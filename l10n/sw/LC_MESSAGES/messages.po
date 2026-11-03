@@ -25,7 +25,7 @@ msgstr ""
 #. Testnet bitcoin
 #: src/seedsigner/gui/components.py
 msgid "tBtc"
-msgstr "bBtc"
+msgstr "tBtc"
 
 #. Testnet sats
 #: src/seedsigner/gui/components.py
@@ -46,7 +46,7 @@ msgid ""
 "You can remove\n"
 "the SD card now"
 msgstr ""
-"Unaweza kuondoa\\n\n"
+"Unaweza kuondoa\n"
 "kadi ya SD sasa"
 
 #: src/seedsigner/gui/toast.py
@@ -67,15 +67,15 @@ msgstr "Pitia taarifa"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "1 input"
-msgstr "Ingizo 1"
+msgstr "ingizo 1"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "input 1"
-msgstr "Ingizo la 1"
+msgstr "ingizo la 1"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "input 2"
-msgstr "Ingizo la 2"
+msgstr "ingizo la 2"
 
 #. Indicates that items have been omitted from a series: e.g. "1, 2, 3, [...],
 #. 8"
@@ -134,14 +134,14 @@ msgstr "Pitia wapokeaji"
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "input"
 msgid_plural "inputs"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ingizo la"
+msgstr[1] "maingizo"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "recipient"
 msgid_plural "recipients"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "mpokeaji"
+msgstr[1] "wapokeaji"
 
 #. Denonination is inserted (e.g. your "btc change" or "sats change")
 #: src/seedsigner/gui/screens/psbt_screens.py
@@ -152,7 +152,7 @@ msgstr "chenji ya {}"
 #: src/seedsigner/gui/screens/psbt_screens.py
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "change address"
-msgstr "Badilisha anwani"
+msgstr "salio kwenye anwani"
 
 #. Describes the address type (change or receive)
 #: src/seedsigner/gui/screens/psbt_screens.py
@@ -484,9 +484,9 @@ msgid ""
 "\n"
 "Donate onchain or LN at:"
 msgstr ""
-"\"SeedSigner ni bure 100%% na ni programu huria, inayofadhiliwa na jamii ya Bitcoin pekee.\n"
+"SeedSigner ni bure 100%% na ni programu huria, inayofadhiliwa na jamii ya Bitcoin pekee.\n"
 "\n"
-"Changia onchain au kupitia LN kwenye:\""
+"Changia onchain au kupitia LN kwenye:"
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py
@@ -532,8 +532,8 @@ msgid ""
 "The {mnemonic_length}th word is built from {num_bits} more entropy bits plus"
 " auto-calculated checksum."
 msgstr ""
-"Neno la {mnemonic_length} linaundwa kutoka biti {num_bits} zaidi za entropy "
-"pamoja na checksum inayohesabiwa kiotomatiki."
+"Neno la {mnemonic_length} linajumuisha biti {num_bits} za entropy na "
+"checksum ya kiotomatiki."
 
 #. current coin-flip number vs total flips (e.g. flip 3 of 4)
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -553,7 +553,7 @@ msgstr "Mkia = 0"
 #. The additional entropy the user supplied (e.g. coin flips)
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Your input: \"{}\""
-msgstr "Ingizo lako: \\\"{}\\\""
+msgstr "Ingizo lako: \"{}\""
 
 #. A function of "x" to be used for detecting errors in "x"
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -563,7 +563,7 @@ msgstr "Checksum"
 #. labeled presentation of the last word in a BIP-39 mnemonic seed phrase.
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Final Word: \"{}\""
-msgstr "Neno la Mwisho: \\\"{}\\\""
+msgstr "Neno la Mwisho: \"{}\""
 
 #. a label for the last word of a 12-word BIP-39 mnemonic seed phrase
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -653,7 +653,7 @@ msgstr "270°"
 #. QR code density option: Low, Medium, High
 #: src/seedsigner/models/settings_definition.py
 msgid "Low"
-msgstr ""
+msgstr "Chini"
 
 #. QR code density option: Low, Medium, High
 #: src/seedsigner/models/settings_definition.py
@@ -895,8 +895,7 @@ msgid ""
 "This transaction spends its entire input value. No change is coming back to "
 "your wallet."
 msgstr ""
-"Muamala huu unatumia thamani yote ya maingizo yake. Hakuna chenji "
-"itakayorudi kwenye pochi yako."
+"Muamala huu unatumia maingizo yake. Hakuna salio itakayorudi kwa pochi."
 
 #. Future-tense used to indicate that this transaction will send this amount,
 #. as opposed to "Send" on its own which could be misread as an instant
@@ -942,9 +941,7 @@ msgstr "Inathibitisha Uhamisho kwa Pochi Yako..."
 #. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
 msgid "Transaction's {} address could not be verified from wallet descriptor."
-msgstr ""
-"Anwani ya {} ya muamala haikuweza kuthibitishwa kutoka kwa kielelezo cha "
-"pochi."
+msgstr "Miamala {} haikuweza kudhibitishwa na kielelezo cha pochi."
 
 #. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
@@ -957,7 +954,7 @@ msgstr "Muamala wa Kutiliwa Shaka"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Address Verification Failed"
-msgstr "Uthibitishaji wa Anwani Umeshindikana"
+msgstr "Anwani imeshindikana"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Discard transaction"
@@ -1270,7 +1267,7 @@ msgstr "Pitia maneno ya seed"
 #. Inserts the word number and the word (e.g. "Word #1 is not "apple"!")
 #: src/seedsigner/views/seed_views.py
 msgid "Word #{} is not \"{}\"!"
-msgstr "Neno #{} si \\\"{}\\\"!"
+msgstr "Neno #{} si \"{}\"!"
 
 #. User selected the wrong word during the mnemonic backup test (e.g.
 #. incorrectly said the 5th word was "zoo")
@@ -1313,7 +1310,7 @@ msgstr "Muundo wa SeedQR"
 
 #: src/seedsigner/views/seed_views.py
 msgid "SeedQR is your private key!"
-msgstr "SeedQR ni funguo zako za faragha!"
+msgstr "SeedQR ni faragha yako!"
 
 #: src/seedsigner/views/seed_views.py
 msgid ""
@@ -1413,7 +1410,7 @@ msgstr "Uchaguzi Unahitajika"
 #. inserted.
 #: src/seedsigner/views/settings_views.py
 msgid "At least one option must be selected for \"{}\"."
-msgstr "Angalau chaguo moja lazima lichaguliwe kwa \\\"{}\\\"."
+msgstr "Angalau chaguo moja lazima lichaguliwe kwa \"{}\"."
 
 #. Text for the button that returns the user to the setting configuration
 #. screen.
@@ -1508,7 +1505,7 @@ msgstr "Pokea Anwani"
 #. label for addresses that collect the change from our own outgoing payments
 #: src/seedsigner/views/tools_views.py
 msgid "Change addresses"
-msgstr "Badilisha Anwani"
+msgstr "Salio kwenye anwani"
 
 #. Multisig policy. For a "2 / 3 multisig" policy, "threshold" = 2; "n" = 3
 #: src/seedsigner/views/tools_views.py
@@ -1534,7 +1531,7 @@ msgstr "Anwani za Kupokea"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Change Addrs"
-msgstr "Kubadilisha Anwani"
+msgstr "Salio kwenye anwani"
 
 #: src/seedsigner/views/view.py
 msgid "Scan"
@@ -1613,7 +1610,7 @@ msgstr "Sasisha mpangilio"
 #. currently...)
 #: src/seedsigner/views/view.py
 msgid "\"{}\" is currently disabled in Settings."
-msgstr "\\\"{}\\\" imelemazwa kwa sasa katika Mipangilio."
+msgstr "\"{}\" imelemazwa kwa sasa katika Mipangilio."
 
 #: src/seedsigner/views/view.py
 msgid "Option Disabled"
@@ -1628,5 +1625,5 @@ msgid ""
 "You must remove the\n"
 "MicroSD card to continue."
 msgstr ""
-"Lazima uondoe\\n\n"
+"Lazima uondoe\n"
 "kadi ya MicroSD ili kuendelea."
