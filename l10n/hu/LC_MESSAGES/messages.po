@@ -156,7 +156,7 @@ msgstr "visszajáró címe"
 #: src/seedsigner/gui/screens/psbt_screens.py
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "receive address"
-msgstr "címzett címe"
+msgstr "fogadási cím"
 
 #. Symbol for index number, e.g. "address #3"
 #: src/seedsigner/gui/screens/psbt_screens.py
@@ -273,7 +273,7 @@ msgstr "Seed szavak: {}/{}"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "BIP-85 Index"
-msgstr "BIP-85 indeksz"
+msgstr "BIP-85 index"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Verify Backup?"
@@ -329,7 +329,7 @@ msgstr "Jelszó ellenőrzése"
 #. fingerprint
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "changes fingerprint"
-msgstr "megváltoztatja az ujjlenyomatot"
+msgstr "ujjlenyomatot módosít"
 
 #. Refers to the SeedQR type: Standard or Compact
 #: src/seedsigner/gui/screens/seed_screens.py
@@ -388,7 +388,7 @@ msgstr "Cím ellenőrizve"
 #. Describes the address index (e.g. "index 7")
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "index {}"
-msgstr "{}. kitevő"
+msgstr "index {}"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Multisig Verification"
@@ -399,8 +399,8 @@ msgid ""
 "Load your multisig wallet descriptor to verify your receive/self-transfer or"
 " change address."
 msgstr ""
-"Töltse be a többaláírásos tárca leírót a címzett/öntranszfer vagy visszajáró"
-" cím hitelesítéséhez."
+"Töltse be a többaláírásos tárca leírót a fogadási/öntranszfer vagy "
+"visszajáró cím hitelesítéséhez."
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Descriptor Loaded"
@@ -480,10 +480,8 @@ msgid ""
 "\n"
 "Donate onchain or LN at:"
 msgstr ""
-"SeedSigner 100%%-ban nyílt forráskódú,\n"
-"kizárólag a Bitcoin közösség által van támogatva.\n"
-"\n"
-"Támogasson láncon vagy LN-en:"
+"A SeedSigner 100%%-ban ingyenes és nyílt forráskódú. Kizárólag a Bitcoin-közösség támogatja.\n"
+"Adományozás on-chain vagy LN-en:"
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py
@@ -904,7 +902,7 @@ msgstr "Küldeni fog"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Next recipient"
-msgstr "Következő befogadó"
+msgstr "Következő címzett"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Skip verification"
@@ -917,7 +915,7 @@ msgstr "Többaláírásos visszajáró hitelesítése"
 #. The amount you're receiving back from the transaction
 #: src/seedsigner/views/psbt_views.py
 msgid "Your Change"
-msgstr "A visszajárója"
+msgstr "Az Ön visszajárója"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Self-Transfer"
@@ -976,7 +974,7 @@ msgstr "Aláírás sikertelen"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Signing with this seed did not add a valid signature."
-msgstr "Ezzel a seed-el való aláírás nem eredményezett helyes aláírást."
+msgstr "Ezzel a seed-del való aláírás nem eredményezett helyes aláírást."
 
 #: src/seedsigner/views/scan_views.py
 msgid "Scan a QR code"
@@ -1159,7 +1157,7 @@ msgstr "Tranzakció szkennelése"
 
 #: src/seedsigner/views/seed_views.py src/seedsigner/views/tools_views.py
 msgid "Address explorer"
-msgstr "Cím böngésző"
+msgstr "Címböngésző"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Backup seed"
@@ -1230,15 +1228,15 @@ msgstr "BIP-85 Num szavak"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Index Error"
-msgstr "BIP-85 kitevő hiba"
+msgstr "BIP-85 index hiba"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Invalid Child Index"
-msgstr "Helytelen gyermek kitevő"
+msgstr "Helytelen gyermek index"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Child Index must be between 0 and 2^31-1."
-msgstr "A BIP-85 gyermek kitevője kötelezően 0 és 2^31-1 között kell legyen."
+msgstr "A BIP-85 gyermek indexe kötelezően 0 és 2^31-1 között kell legyen."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Try again"
@@ -1333,7 +1331,7 @@ msgstr "Hiba!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Your transcribed SeedQR does not match your original seed!"
-msgstr "Az átírt SeedQR nem egyezik meg az eredeti seed-el!"
+msgstr "Az átírt SeedQR nem egyezik meg az eredeti seed-del!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Review SeedQR"
@@ -1419,8 +1417,7 @@ msgstr "Visszalépés a beállításokba"
 #: src/seedsigner/views/settings_views.py
 msgid "Persistent Settings enabled. Settings saved to SD card."
 msgstr ""
-"Állandó beállítások bekapcsolva. A beállítások az SD kártyára kerülnek "
-"mentésre."
+"Megmaradó beállítások engedélyezve. A beállítások mentve az SD-kártyára."
 
 #: src/seedsigner/views/settings_views.py
 msgid "Settings updated in temporary memory"
@@ -1499,7 +1496,7 @@ msgstr "Tárca leírása szkennelése"
 #. label for addresses where others send us incoming payments
 #: src/seedsigner/views/tools_views.py
 msgid "Receive addresses"
-msgstr "címzett címek"
+msgstr "fogadási címek"
 
 #. label for addresses that collect the change from our own outgoing payments
 #: src/seedsigner/views/tools_views.py
@@ -1518,7 +1515,7 @@ msgstr "Címek számítása..."
 
 #: src/seedsigner/views/tools_views.py
 msgid "Custom Derivation address explorer not yet implemented"
-msgstr "Saját származtatási cím böngésző még nincs megvalósítva"
+msgstr "Saját származtatási címböngésző még nincs megvalósítva"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Single sig descriptors not yet supported"
@@ -1526,7 +1523,7 @@ msgstr "Egy aláírásos leírások még nincsenek témogatva"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Receive Addrs"
-msgstr "címzett címek"
+msgstr "fogadási címek"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Change Addrs"
