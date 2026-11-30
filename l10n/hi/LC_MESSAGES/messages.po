@@ -5,16 +5,16 @@
 # 
 # Translators:
 # tanveer A, 2025
-# Chaitanya Keyal, 2026
+# okaybro, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: seedsigner 0.8.7\n"
+"Project-Id-Version: seedsigner 0.8.8\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-03-05 22:02+0000\n"
+"POT-Creation-Date: 2026-11-29 19:46+0000\n"
 "PO-Revision-Date: 2022-04-29 13:50+0000\n"
-"Last-Translator: Chaitanya Keyal, 2026\n"
+"Last-Translator: okaybro, 2026\n"
 "Language-Team: Hindi (https://app.transifex.com/seedsigner/teams/135832/hi/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -144,6 +144,12 @@ msgid_plural "recipients"
 msgstr[0] "प्राप्तकर्ता"
 msgstr[1] "प्राप्तकर्ता"
 
+#. Sats destroyed by an OP_RETURN output; sits alongside "recipients", "fee",
+#. and "change" in the transaction's arithmetic
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burned"
+msgstr "नष्ट"
+
 #. Denonination is inserted (e.g. your "btc change" or "sats change")
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "{} change"
@@ -170,10 +176,35 @@ msgstr "#"
 msgid "Address verified!"
 msgstr "पता सत्यापित!"
 
+#. Variable is an address index such as "#20000". Calls out that this address
+#. is far beyond the addresses being spent.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Distant index {}"
+msgstr "दूर का इंडेक्स {}"
+
 #. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "raw hex data"
 msgstr "रॉ हेक्स डेटा"
+
+#. How much of an OP_RETURN payload too large to show all of could not be
+#. displayed (e.g. "3,456 bytes not shown"). Keep it short: it must fit on one
+#. line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "{} bytes not shown"
+msgstr "{} बाइट्स नहीं दिखाए गए"
+
+#. An OP_RETURN output destroys any sats sent to it (e.g. "burns 10,000
+#. sats").
+#. Keep it short: it must fit on one line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burns {} sats"
+msgstr "{} sats नष्ट करता है"
+
+#. Shown in place of an OP_RETURN payload when the output carries no data
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "(no data)"
+msgstr "(कोई डेटा नहीं)"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Sign Transaction"
@@ -215,7 +246,8 @@ msgstr "सफल!"
 msgid "OK"
 msgstr "ठीक है"
 
-#: src/seedsigner/gui/screens/screen.py
+#: src/seedsigner/gui/screens/screen.py src/seedsigner/views/psbt_views.py
+#: src/seedsigner/views/seed_views.py
 msgid "Caution"
 msgstr "सावधान"
 
@@ -487,6 +519,11 @@ msgstr ""
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py
+msgid "Version"
+msgstr "वर्ज़न"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py
 msgid "Settings QR"
 msgstr "सेटिंग QR"
 
@@ -498,9 +535,19 @@ msgstr "सेटिंग अपडेट हो गई..."
 msgid "Home"
 msgstr "होम"
 
+#. Counts frames collected so far vs the total required (e.g. 12/50)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "{}/{}"
+msgstr "{}/{}"
+
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "click a button"
 msgstr "बटन दबाएं"
+
+#. Shown while the camera gathers the image frames a new seed requires
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Collecting entropy frames"
+msgstr "एंट्रॉपी फ्रेम्स इकट्ठा हो रहे हैं"
 
 #. A prompt to the user to either accept or reshoot the image
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -820,7 +867,7 @@ msgstr "पार्टनर लोगो दिखाएं"
 #. ili9341)
 #: src/seedsigner/models/settings_definition.py
 msgid "Display type"
-msgstr " डिस्प्ले प्रकार"
+msgstr "डिस्प्ले प्रकार"
 
 #. Hardware settings option to invert how the screen driver displays colors.
 #: src/seedsigner/models/settings_definition.py
@@ -859,27 +906,50 @@ msgstr "{} (?)"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Select Signer"
-msgstr " साइनर चुनें"
+msgstr "साइनर चुनें"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Parsing PSBT..."
 msgstr "PSBT पढ़ा जा रहा है..."
 
-#: src/seedsigner/views/psbt_views.py
-msgid "Unsupported Script Type!"
-msgstr "असमर्थित स्क्रिप्ट प्रकार!"
-
-#: src/seedsigner/views/psbt_views.py
-msgid ""
-"Transaction has unsupported input script type, please verify your change "
-"addresses."
-msgstr ""
-"लेन-देन में असमर्थित इनपुट स्क्रिप्ट टाइप है, कृपया अपने चेंज पतों की जाँच "
-"करें।"
-
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
 msgid "Continue"
 msgstr "आगे"
+
+#. Total sats destroyed by this transaction's OP_RETURN outputs (e.g. "10,000
+#. sats")
+#: src/seedsigner/views/psbt_views.py
+msgid "{} sats"
+msgstr "{} sats"
+
+#. "Burns" means the sats are destroyed: sent to OP_RETURN outputs, which can
+#. never be spent. "OP_RETURN" is a technical term, should probably NOT be
+#. translated in most languages
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction burns these sats in OP_RETURN outputs. They can never be "
+"spent."
+msgstr ""
+"यह लेन-देन इन sats को OP_RETURN में नष्ट करता है। ये कभी खर्च नहीं हो सकते।"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "High Fee!"
+msgstr "ज़्यादा शुल्क!"
+
+#. Variable is the percentage of the total output value (excluding change)
+#. that
+#. the fee exceeds. (e.g. "This transaction has a fee higher than 25% of the
+#. total output value (excluding change).") If your language uses the percent
+#. sign ("%"), your translation must also use two percent signs ("%%") due to
+#. python formatting oddities. "{}%%" will be rendered as "25%".
+#: src/seedsigner/views/psbt_views.py
+#, python-format
+msgid ""
+"This transaction has a fee higher than {}%% of the total output value "
+"(excluding change)."
+msgstr ""
+"इस लेन-देन का शुल्क कुल आउटपुट वैल्यू (चेंज को छोड़कर) के {}%% से ज़्यादा "
+"है।"
 
 #. User will receive no change back; the inputs to this transaction are fully
 #. spent
@@ -894,6 +964,21 @@ msgid ""
 msgstr ""
 "यह लेन-देन पूरी इनपुट वैल्यू खर्च करता है। आपके वॉलेट में कोई चेंज वापस नहीं"
 " आ रहा है।"
+
+#. Warns that funds are coming back to the user's own wallet (as change or a
+#. self-transfer) at an address far beyond the ones this transaction spends
+#. from, which their wallet may not look far enough ahead to find.
+#: src/seedsigner/views/psbt_views.py
+msgid "Distant Address"
+msgstr "दूर का पता"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Funds return to an address far beyond the ones being spent. Your wallet may "
+"not find them."
+msgstr ""
+"राशि खर्च हो रहे पतों से बहुत आगे के पते पर लौट रही है। आपका वॉलेट इसे शायद "
+"न ढूँढे।"
 
 #. Future-tense used to indicate that this transaction will send this amount,
 #. as opposed to "Send" on its own which could be misread as an instant
@@ -915,6 +1000,10 @@ msgstr "जाँच छोड़ें"
 msgid "Verify multisig change"
 msgstr "मल्टीसिग चेंज जाँचें"
 
+#: src/seedsigner/views/psbt_views.py
+msgid "Verify multisig addr"
+msgstr "मल्टीसिग पता जाँचें"
+
 #. The amount you're receiving back from the transaction
 #: src/seedsigner/views/psbt_views.py
 msgid "Your Change"
@@ -924,39 +1013,208 @@ msgstr "आपका चेंज"
 msgid "Self-Transfer"
 msgstr "सेल्फ-ट्रांसफर"
 
+#. The amount you're receiving back from the transaction, not yet verified as
+#. going to your wallet
 #: src/seedsigner/views/psbt_views.py
-msgid "Verify multisig addr"
-msgstr "मल्टीसिग पता जाँचें"
+msgid "Unverified Change"
+msgstr "असत्यापित चेंज"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Verifying Change..."
-msgstr "चेंज जाँचा जा रहा है..."
+msgid "Unverified Self-Transfer"
+msgstr "असत्यापित सेल्फ-ट्रांसफर"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Verifying Self-Transfer..."
-msgstr "सेल्फ-ट्रांसफर जाँचा जा रहा है..."
+msgid "Proceed anyway"
+msgstr "फिर भी आगे बढ़ें"
 
-#. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
-msgid "Transaction's {} address could not be verified from wallet descriptor."
-msgstr "{} पता डिस्क्रिप्टर से सत्यापित नहीं हुआ।"
+msgid ""
+"This address can't be verified as yours unless you scan your descriptor."
+msgstr ""
+"अपना डिस्क्रिप्टर स्कैन किए बिना यह सत्यापित नहीं हो सकता कि यह पता आपका है।"
 
-#. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
-msgid "Transaction's {} address could not be generated from your seed."
-msgstr "{} पता सीड से प्राप्त नहीं हुआ।"
+msgid "Select a different seed"
+msgstr "अलग सीड चुनें"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Seed Can't Sign"
+msgstr "सीड हस्ताक्षर नहीं कर सकता"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "None of the inputs in this transaction are controlled by this seed."
+msgstr "इस लेन-देन का कोई भी इनपुट इस सीड का नहीं है।"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Discard transaction"
+msgstr "लेन-देन हटाएं"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Suspicious Transaction"
 msgstr "संदिग्ध लेन-देन"
 
 #: src/seedsigner/views/psbt_views.py
+msgid "Likely an Attack!"
+msgstr "संभावित हमला!"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The transaction's change/self-transfer output is not going back to your "
+"wallet."
+msgstr ""
+"इस लेन-देन का चेंज/सेल्फ-ट्रांसफर आउटपुट आपके वॉलेट में नहीं लौट रहा है।"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Transaction Problem"
+msgstr "लेन-देन में समस्या"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction incorrectly claims that one of its inputs belongs to this "
+"seed."
+msgstr "यह लेन-देन गलत दावा करता है कि इसका एक इनपुट इस सीड का है।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction claims too many keys for one of its outputs."
+msgstr ""
+"यह लेन-देन अपने एक आउटपुट के लिए बहुत ज़्यादा कुंजियों का दावा करता है।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction claims taproot and non-taproot keys for the same script."
+msgstr ""
+"यह लेन-देन एक ही स्क्रिप्ट के लिए टैपरूट और नॉन-टैपरूट दोनों कुंजियों का "
+"दावा करता है।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's OP_RETURN data is malformed."
+msgstr "इस लेन-देन का OP_RETURN डेटा खराब है।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction uses a key of yours that this device will not sign with."
+msgstr ""
+"यह लेन-देन आपकी ऐसी कुंजी का उपयोग करता है जिससे यह डिवाइस हस्ताक्षर नहीं "
+"करेगा।"
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents where one of its outputs pays."
+msgstr "यह लेन-देन अपने एक आउटपुट का पता गलत बताता है।"
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents which keys own an input."
+msgstr "यह लेन-देन अपने एक इनपुट की कुंजियाँ गलत बताता है।"
+
+#. The transaction's outputs spend more than its inputs hold, which is
+#. impossible.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's outputs send more than its inputs provide."
+msgstr "इस लेन-देन के आउटपुट, इनपुट से ज़्यादा राशि भेजते हैं।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction left out a script that one of its inputs needs."
+msgstr "इस लेन-देन में वह स्क्रिप्ट नहीं है जो इसके एक इनपुट को चाहिए।"
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied the wrong script for one of its inputs."
+msgstr "इस लेन-देन में एक इनपुट के लिए गलत स्क्रिप्ट दी गई है।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied an extra script for one of its inputs."
+msgstr "इस लेन-देन में एक इनपुट के लिए एक्स्ट्रा स्क्रिप्ट दी गई है।"
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
+msgid "Not Yet Implemented"
+msgstr "अभी उपलब्ध नहीं है"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction needs a taproot script path signature."
+msgstr "इस लेन-देन को टैपरूट स्क्रिप्ट पाथ सिग्नेचर चाहिए।"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Unsafe Derivation Path"
+msgstr "असुरक्षित डेरिवेशन पाथ"
+
+#. Variable is a derivation path such as "m/84'/0'/0'/5/0", shown on its own
+#. line, where this transaction sends funds back to the user's seed. "Our"
+#. refers to SeedSigner.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"{}\n"
+"failed our safety checks."
+msgstr ""
+"{}\n"
+"हमारी सुरक्षा जाँच में विफल रहा।"
+
+#. This transaction includes inputs from multiple wallets (accounts)
+#. controlled
+#. by this seed. This can be allowed for some script types, but not this one.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Inputs from multiple wallets: cannot complete verification for this script "
+"type."
+msgstr ""
+"कई वॉलेट से इनपुट: इस स्क्रिप्ट प्रकार के लिए सत्यापन पूरा नहीं हो सकता।"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction has an output whose keys are not properly sorted. BIP-67 "
+"compliance is required."
+msgstr ""
+"इस लेन-देन के एक आउटपुट की कुंजियाँ सही क्रम में नहीं हैं। BIP-67 का पालन "
+"ज़रूरी है।"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Wrong Descriptor"
+msgstr "गलत डिस्क्रिप्टर"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Descriptor Mismatch"
+msgstr "डिस्क्रिप्टर मेल नहीं खाता"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This descriptor is not for the wallet this transaction spends from."
+msgstr "यह डिस्क्रिप्टर उस वॉलेट का नहीं है जिससे यह लेन-देन खर्च करता है।"
+
+#. Variable is either "change" or "self-transfer".
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The descriptor matches the transaction's inputs, but not its {} address."
+msgstr ""
+"डिस्क्रिप्टर लेन-देन के इनपुट से मेल खाता है, लेकिन इसके {} पते से नहीं।"
+
+#: src/seedsigner/views/psbt_views.py
 msgid "Address Verification Failed"
 msgstr "पता सत्यापन विफल"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Discard transaction"
-msgstr "लेन-देन हटाएं"
+msgid ""
+"This transaction's input amounts cannot be verified, so its fee cannot be "
+"trusted."
+msgstr ""
+"इनपुट वैल्यू सत्यापित नहीं हो सकती, इसलिए इस लेन-देन का शुल्क भरोसेमंद नहीं "
+"है।"
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction is missing required data for one of its inputs."
+msgstr "इस लेन-देन में इसके एक इनपुट के लिए ज़रूरी डेटा नहीं है।"
+
+#. Title for one of several OP_RETURN outputs (e.g. "OP_RETURN (#2)").
+#. "OP_RETURN" is a technical term, should probably NOT be translated in most
+#. languages
+#: src/seedsigner/views/psbt_views.py
+msgid "OP_RETURN (#{})"
+msgstr "OP_RETURN (#{})"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Approve transaction"
@@ -1024,7 +1282,7 @@ msgstr "पता QR अपेक्षित था"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Unknown QR Type"
-msgstr " अज्ञात QR प्रकार"
+msgstr "अज्ञात QR प्रकार"
 
 #: src/seedsigner/views/scan_views.py
 msgid "QRCode is invalid or is a data format not yet supported."
@@ -1090,7 +1348,7 @@ msgstr "जाँचें और बदलें"
 
 #: src/seedsigner/views/seed_views.py src/seedsigner/views/tools_views.py
 msgid "Discard"
-msgstr " हटाएं"
+msgstr "हटाएं"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Invalid Mnemonic!"
@@ -1361,6 +1619,14 @@ msgid "Cancel"
 msgstr "रद्द करें"
 
 #: src/seedsigner/views/seed_views.py
+msgid "Unsupported Descriptor"
+msgstr "डिस्क्रिप्टर समर्थित नहीं"
+
+#: src/seedsigner/views/seed_views.py
+msgid "This device can't verify addresses with this descriptor."
+msgstr "यह डिवाइस इस डिस्क्रिप्टर से पते सत्यापित नहीं कर सकता।"
+
+#: src/seedsigner/views/seed_views.py
 msgid "Return to transaction"
 msgstr "लेन-देन पर वापस जाएं"
 
@@ -1435,6 +1701,15 @@ msgstr "पता सत्यापित करें"
 msgid "Tools"
 msgstr "टूल्स"
 
+#. Shown when the camera fails to collect enough frames for a new seed.
+#. "expected" and "actual" are the number of frames.
+#: src/seedsigner/views/tools_views.py
+msgid ""
+"Entropy collection failed. Expected {expected} preview frames, got {actual}"
+msgstr ""
+"एंट्रॉपी इकट्ठा नहीं हो सकी। {expected} प्रीव्यू फ्रेम्स चाहिए थे, {actual} "
+"मिले"
+
 #: src/seedsigner/views/tools_views.py
 msgid "12 words"
 msgstr "12 शब्द"
@@ -1507,7 +1782,7 @@ msgstr "{threshold} / {n} मल्टीसिग"
 #. a status message that our payment addresses are being calculated
 #: src/seedsigner/views/tools_views.py
 msgid "Calculating addrs..."
-msgstr "पते की गणना जारी है..,"
+msgstr "पते की गणना जारी है..."
 
 #: src/seedsigner/views/tools_views.py
 msgid "Custom Derivation address explorer not yet implemented"
@@ -1547,15 +1822,11 @@ msgstr "रीसेट / पावर"
 
 #: src/seedsigner/views/view.py
 msgid "This is still on our to-do list!"
-msgstr "आने वाले समय में आएगा"
+msgstr "आने वाले समय में आएगा!"
 
 #: src/seedsigner/views/view.py
 msgid "Work In Progress"
 msgstr "विकास में है"
-
-#: src/seedsigner/views/view.py
-msgid "Not Yet Implemented"
-msgstr "अभी उपलब्ध नहीं है"
 
 #: src/seedsigner/views/view.py
 msgid "Back to main menu"
