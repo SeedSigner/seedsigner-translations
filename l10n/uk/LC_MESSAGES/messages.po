@@ -184,7 +184,7 @@ msgstr "Адресу перевірено!"
 #. is far beyond the addresses being spent.
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Distant index {}"
-msgstr "Надто далек. індекс {}"
+msgstr "Дуже далек. індекс {}"
 
 #. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
 #: src/seedsigner/gui/screens/psbt_screens.py
