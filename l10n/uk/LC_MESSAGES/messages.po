@@ -4,8 +4,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Yurii Znakhurenko, 2026
 # okaybro, 2026
+# Yurii Znakhurenko, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-11-29 19:46+0000\n"
 "PO-Revision-Date: 2022-04-29 13:50+0000\n"
-"Last-Translator: okaybro, 2026\n"
+"Last-Translator: Yurii Znakhurenko, 2026\n"
 "Language-Team: Ukrainian (https://app.transifex.com/seedsigner/teams/135832/uk/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -184,7 +184,7 @@ msgstr "Адресу перевірено!"
 #. is far beyond the addresses being spent.
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Distant index {}"
-msgstr "Надто далекий індекс {}"
+msgstr "Надто далек. індекс {}"
 
 #. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
 #: src/seedsigner/gui/screens/psbt_screens.py
@@ -983,9 +983,7 @@ msgstr "Адреса надто далеко"
 msgid ""
 "Funds return to an address far beyond the ones being spent. Your wallet may "
 "not find them."
-msgstr ""
-"Кошти повертаються на адресу, що далеко за межами витрачуваних. Ваш гаманець"
-" може їх не знайти."
+msgstr "Адреса повернення надто далеко. Гаманець може не знайти кошти."
 
 #. Future-tense used to indicate that this transaction will send this amount,
 #. as opposed to "Send" on its own which could be misread as an instant
