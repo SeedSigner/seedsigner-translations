@@ -7,7 +7,7 @@ We want as many languages as possible in SeedSigner and are so grateful for ever
 
 
 ## Translators' telegram group
-First, make sure you join our [translators' telegram group](https://t.me/seedsigner_translators).
+First, make sure you join our [translators' telegram group](https://t.me/+oZMMY6yYyXk0YWNh).
 
 This is where we coordinate efforts, answer translators' questions, etc.
 
@@ -36,7 +36,7 @@ When it prompts you to select a language, note a few things:
 * And often the language you're looking for has already been added to our project ("Available to translate" in the screenshot above) so just select that.
 
 * Only in rare exceptions do we opt for the full language + country code entry (pt_BR = Portuguese as spoken in Brazil which is distinct from pt_PR = Portuguese as spoken in Portugal) or for important variants (zh-Hans = Simplified Chinese, zh-Hant = Traditional Chinese).
-  * If you think your translation effort requires this level of specificity beyond the base language entry ("X as spoken in country A is totally different than X as spoken in country B!"), reach out to us in the translators' telegram group to discuss.
+  * If you think your translation effort requires this level of specificity beyond the base language entry ("X as spoken in country A is totally different than X as spoken in country B!"), reach out to us in the [translators' telegram group](https://t.me/+oZMMY6yYyXk0YWNh) to discuss.
 
 
 ## Wait for approval
