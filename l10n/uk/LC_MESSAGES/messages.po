@@ -1,7 +1,7 @@
 # Translations template for seedsigner.
 # Copyright (C) 2026 ORGANIZATION
 # This file is distributed under the same license as the seedsigner project.
-# FIRST AUTHOR <yurii@ukrmarine.com>, 2026.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
 # okaybro, 2026
@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: seedsigner 0.8.8\n"
-"Report-Msgid-Bugs-To: yurii@ukrmarine.com\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-11-29 19:46+0000\n"
 "PO-Revision-Date: 2022-04-29 13:50+0000\n"
 "Last-Translator: Yurii Znakhurenko, 2026\n"
