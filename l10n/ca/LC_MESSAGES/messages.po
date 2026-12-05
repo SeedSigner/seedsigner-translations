@@ -5,17 +5,17 @@
 # 
 # Translators:
 # notepad, 2024
-# Marcel Hernandez, 2025
 # roger, 2025
 # Jordi Llonch Esteve, 2026
+# Marcel Hernandez, 2026
 # Pol Espinasa, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: seedsigner 0.8.7\n"
+"Project-Id-Version: seedsigner 0.8.8\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-03-05 22:02+0000\n"
+"POT-Creation-Date: 2026-11-29 19:46+0000\n"
 "PO-Revision-Date: 2022-04-29 13:50+0000\n"
 "Last-Translator: Pol Espinasa, 2026\n"
 "Language-Team: Catalan (https://app.transifex.com/seedsigner/teams/135832/ca/)\n"
@@ -147,6 +147,12 @@ msgid_plural "recipients"
 msgstr[0] "receptor"
 msgstr[1] "destinataris"
 
+#. Sats destroyed by an OP_RETURN output; sits alongside "recipients", "fee",
+#. and "change" in the transaction's arithmetic
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burned"
+msgstr "cremats"
+
 #. Denonination is inserted (e.g. your "btc change" or "sats change")
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "{} change"
@@ -173,10 +179,35 @@ msgstr "#"
 msgid "Address verified!"
 msgstr "Adreça verificada!"
 
+#. Variable is an address index such as "#20000". Calls out that this address
+#. is far beyond the addresses being spent.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Distant index {}"
+msgstr "Índex distant {}"
+
 #. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "raw hex data"
 msgstr "dades en hexadecimal"
+
+#. How much of an OP_RETURN payload too large to show all of could not be
+#. displayed (e.g. "3,456 bytes not shown"). Keep it short: it must fit on one
+#. line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "{} bytes not shown"
+msgstr "{} bytes truncats"
+
+#. An OP_RETURN output destroys any sats sent to it (e.g. "burns 10,000
+#. sats").
+#. Keep it short: it must fit on one line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burns {} sats"
+msgstr "crema {} sats"
+
+#. Shown in place of an OP_RETURN payload when the output carries no data
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "(no data)"
+msgstr "(sense dades)"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Sign Transaction"
@@ -218,7 +249,8 @@ msgstr "Èxit!"
 msgid "OK"
 msgstr "OK"
 
-#: src/seedsigner/gui/screens/screen.py
+#: src/seedsigner/gui/screens/screen.py src/seedsigner/views/psbt_views.py
+#: src/seedsigner/views/seed_views.py
 msgid "Caution"
 msgstr "Atenció"
 
@@ -449,7 +481,7 @@ msgstr "ruta de derivació"
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py src/seedsigner/views/view.py
 msgid "Settings"
-msgstr " Opcions"
+msgstr "Opcions"
 
 #. Short for "Input/Output"; screen to make sure the buttons and camera are
 #. working properly
@@ -492,6 +524,11 @@ msgstr ""
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py
+msgid "Version"
+msgstr "Versió"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py
 msgid "Settings QR"
 msgstr "Preferències QR"
 
@@ -503,9 +540,19 @@ msgstr "Preferències actualitzades..."
 msgid "Home"
 msgstr "Inici"
 
+#. Counts frames collected so far vs the total required (e.g. 12/50)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "{}/{}"
+msgstr "{}/{}"
+
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "click a button"
 msgstr "prem un botó"
+
+#. Shown while the camera gathers the image frames a new seed requires
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Collecting entropy frames"
+msgstr "Recopilant entropia"
 
 #. A prompt to the user to either accept or reshoot the image
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -870,21 +917,45 @@ msgstr "Escull Firmant"
 msgid "Parsing PSBT..."
 msgstr "Analitzant PSBT..."
 
-#: src/seedsigner/views/psbt_views.py
-msgid "Unsupported Script Type!"
-msgstr "Tipus de script no reconegut"
-
-#: src/seedsigner/views/psbt_views.py
-msgid ""
-"Transaction has unsupported input script type, please verify your change "
-"addresses."
-msgstr ""
-"La transacció conté un script d'entrada no reconegut, verifica la teva "
-"adreça de canvi."
-
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
 msgid "Continue"
 msgstr "Continuar"
+
+#. Total sats destroyed by this transaction's OP_RETURN outputs (e.g. "10,000
+#. sats")
+#: src/seedsigner/views/psbt_views.py
+msgid "{} sats"
+msgstr "{} sats"
+
+#. "Burns" means the sats are destroyed: sent to OP_RETURN outputs, which can
+#. never be spent. "OP_RETURN" is a technical term, should probably NOT be
+#. translated in most languages
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction burns these sats in OP_RETURN outputs. They can never be "
+"spent."
+msgstr ""
+"Aquesta transacció crema els sats en sortides OP_RETURN. Mai es podran "
+"tornar a gastar."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "High Fee!"
+msgstr "Comissió elevada!"
+
+#. Variable is the percentage of the total output value (excluding change)
+#. that
+#. the fee exceeds. (e.g. "This transaction has a fee higher than 25% of the
+#. total output value (excluding change).") If your language uses the percent
+#. sign ("%"), your translation must also use two percent signs ("%%") due to
+#. python formatting oddities. "{}%%" will be rendered as "25%".
+#: src/seedsigner/views/psbt_views.py
+#, python-format
+msgid ""
+"This transaction has a fee higher than {}%% of the total output value "
+"(excluding change)."
+msgstr ""
+"Aquesta transacció té una comissió superior al {}%% del valor total de la "
+"sortida (excloent el canvi)."
 
 #. User will receive no change back; the inputs to this transaction are fully
 #. spent
@@ -899,6 +970,21 @@ msgid ""
 msgstr ""
 "Aquesta transacció gastarà la totalitat del valor de les entrades. No hi "
 "haurà canvi."
+
+#. Warns that funds are coming back to the user's own wallet (as change or a
+#. self-transfer) at an address far beyond the ones this transaction spends
+#. from, which their wallet may not look far enough ahead to find.
+#: src/seedsigner/views/psbt_views.py
+msgid "Distant Address"
+msgstr "Adreça distant"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Funds return to an address far beyond the ones being spent. Your wallet may "
+"not find them."
+msgstr ""
+"Els fons tornen a una adreça fora del teu gap límit. Pot ser que la "
+"bitlletera no els trobi."
 
 #. Future-tense used to indicate that this transaction will send this amount,
 #. as opposed to "Send" on its own which could be misread as an instant
@@ -920,6 +1006,10 @@ msgstr "Ometre la verificació"
 msgid "Verify multisig change"
 msgstr "Verificar el canvi de la multisig"
 
+#: src/seedsigner/views/psbt_views.py
+msgid "Verify multisig addr"
+msgstr "Verificar adreça multisig"
+
 #. The amount you're receiving back from the transaction
 #: src/seedsigner/views/psbt_views.py
 msgid "Your Change"
@@ -929,39 +1019,223 @@ msgstr "El teu canvi"
 msgid "Self-Transfer"
 msgstr "Autotransferència"
 
+#. The amount you're receiving back from the transaction, not yet verified as
+#. going to your wallet
 #: src/seedsigner/views/psbt_views.py
-msgid "Verify multisig addr"
-msgstr "Verificar adreça multisig"
+msgid "Unverified Change"
+msgstr "Canvi no verificat"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Verifying Change..."
-msgstr "Verificant canvi..."
+msgid "Unverified Self-Transfer"
+msgstr "Autotransfe no verificada"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Verifying Self-Transfer..."
-msgstr "Verificant autotransferència..."
+msgid "Proceed anyway"
+msgstr "Continua igualment"
 
-#. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
-msgid "Transaction's {} address could not be verified from wallet descriptor."
-msgstr "No s’ha pogut verificar l’adreça {} a partir del descriptor."
+msgid ""
+"This address can't be verified as yours unless you scan your descriptor."
+msgstr ""
+"Aquesta adreça no es pot verificar com a teva si no escaneges el descriptor."
 
-#. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
-msgid "Transaction's {} address could not be generated from your seed."
-msgstr "No s’ha pogut generar l’adreça {} a partir de la llavor."
+msgid "Select a different seed"
+msgstr "Selecciona una llavor diferent"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Seed Can't Sign"
+msgstr "Aquesta llavor no pot firmar"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "None of the inputs in this transaction are controlled by this seed."
+msgstr ""
+"Cap dels inputs d'aquesta transacció està controlat per aquesta llavor."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Discard transaction"
+msgstr "Descartar la transacció"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Suspicious Transaction"
 msgstr "Transacció sospitosa"
 
 #: src/seedsigner/views/psbt_views.py
+msgid "Likely an Attack!"
+msgstr "Probablement un atac!"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The transaction's change/self-transfer output is not going back to your "
+"wallet."
+msgstr ""
+"La sortida de canvi/auto-transferència de la transacció no torna a la teva "
+"cartera."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Transaction Problem"
+msgstr "Problema amb la transacció"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction incorrectly claims that one of its inputs belongs to this "
+"seed."
+msgstr ""
+"Aquesta transacció afirma erròniament que una de les seves entrades pertany "
+"a aquesta llavor."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction claims too many keys for one of its outputs."
+msgstr ""
+"Aquesta transacció reclama massa claus per a una de les seves sortides."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction claims taproot and non-taproot keys for the same script."
+msgstr ""
+"Aquesta transacció reclama claus taproot i no taproot per al mateix script."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's OP_RETURN data is malformed."
+msgstr "Les dades OP_RETURN d'aquesta transacció estàn malformades."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction uses a key of yours that this device will not sign with."
+msgstr ""
+"Aquesta transacció utilitza una clau teva amb la qual aquest dispositiu no "
+"signarà."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents where one of its outputs pays."
+msgstr ""
+"Aquesta transacció representa erròniament on paga una de les seves sortides."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents which keys own an input."
+msgstr "Aquesta transacció no representa quines claus posseeixen una entrada."
+
+#. The transaction's outputs spend more than its inputs hold, which is
+#. impossible.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's outputs send more than its inputs provide."
+msgstr ""
+"Les sortides d'aquesta transacció contenen més sats dels que hi ha a les "
+"entrades."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction left out a script that one of its inputs needs."
+msgstr ""
+"A aquesta transacció li fata un script que una de les seves entrades "
+"necessiat."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied the wrong script for one of its inputs."
+msgstr ""
+"Aquesta transacció té un script incorrecte en una de les seves entrades."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied an extra script for one of its inputs."
+msgstr "Aquesta transacció té un script extra en una de les seves entrades."
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
+msgid "Not Yet Implemented"
+msgstr "Encara no està implementat"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction needs a taproot script path signature."
+msgstr ""
+"Aquesta transacció necessita una signatura feta amb un script path de "
+"taproot."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Unsafe Derivation Path"
+msgstr "Ruta de derivació insegura"
+
+#. Variable is a derivation path such as "m/84'/0'/0'/5/0", shown on its own
+#. line, where this transaction sends funds back to the user's seed. "Our"
+#. refers to SeedSigner.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"{}\n"
+"failed our safety checks."
+msgstr ""
+"{}\n"
+"ha fallat les nostres comprovacions de seguretat."
+
+#. This transaction includes inputs from multiple wallets (accounts)
+#. controlled
+#. by this seed. This can be allowed for some script types, but not this one.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Inputs from multiple wallets: cannot complete verification for this script "
+"type."
+msgstr ""
+"Entrades de múltiples carteres: no es pot completar la verificació d'aquest "
+"tipus de script."
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction has an output whose keys are not properly sorted. BIP-67 "
+"compliance is required."
+msgstr ""
+"La transacció té una sortida amb claus públiques no ordenades correctament. "
+"Seguir el BIP-67 és obligatori."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Wrong Descriptor"
+msgstr "Descriptor incorrecte"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Descriptor Mismatch"
+msgstr "El Descriptor No Coincideix"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This descriptor is not for the wallet this transaction spends from."
+msgstr ""
+"Aquest descriptor no és per a la cartera d'on gasta aquesta transacció."
+
+#. Variable is either "change" or "self-transfer".
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The descriptor matches the transaction's inputs, but not its {} address."
+msgstr ""
+"El descriptor coincideix amb les entrades de la tx, però no amb l'adreça {}."
+
+#: src/seedsigner/views/psbt_views.py
 msgid "Address Verification Failed"
 msgstr "Verificació d'adreça fallida"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Discard transaction"
-msgstr "Descartar la transacció"
+msgid ""
+"This transaction's input amounts cannot be verified, so its fee cannot be "
+"trusted."
+msgstr ""
+"Les quantitats de les entrades de la transacció no es poden verificar, la "
+"comissió pot no ser fiable."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction is missing required data for one of its inputs."
+msgstr ""
+"A aquesta transacció li falten dades obligatories d'alguna de les seves "
+"entrades."
+
+#. Title for one of several OP_RETURN outputs (e.g. "OP_RETURN (#2)").
+#. "OP_RETURN" is a technical term, should probably NOT be translated in most
+#. languages
+#: src/seedsigner/views/psbt_views.py
+msgid "OP_RETURN (#{})"
+msgstr "OP_RETURN (#{})"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Approve transaction"
@@ -1373,6 +1647,14 @@ msgid "Cancel"
 msgstr "Cancel·la"
 
 #: src/seedsigner/views/seed_views.py
+msgid "Unsupported Descriptor"
+msgstr "Descriptor no suportat"
+
+#: src/seedsigner/views/seed_views.py
+msgid "This device can't verify addresses with this descriptor."
+msgstr "Aquest dispositiu no pot verificar adreçes amb aquest descriptor."
+
+#: src/seedsigner/views/seed_views.py
 msgid "Return to transaction"
 msgstr "Torna a la transacció"
 
@@ -1449,6 +1731,15 @@ msgstr "Verificar adreça"
 #: src/seedsigner/views/tools_views.py src/seedsigner/views/view.py
 msgid "Tools"
 msgstr "Eines"
+
+#. Shown when the camera fails to collect enough frames for a new seed.
+#. "expected" and "actual" are the number of frames.
+#: src/seedsigner/views/tools_views.py
+msgid ""
+"Entropy collection failed. Expected {expected} preview frames, got {actual}"
+msgstr ""
+"La recollida d'entropia ha fallat. S'esperaven {expected} fotogrames de "
+"previsualització, se n'ha obtingut {actual}"
 
 #: src/seedsigner/views/tools_views.py
 msgid "12 words"
@@ -1569,10 +1860,6 @@ msgid "Work In Progress"
 msgstr "Treball en curs"
 
 #: src/seedsigner/views/view.py
-msgid "Not Yet Implemented"
-msgstr "Encara no està implementat"
-
-#: src/seedsigner/views/view.py
 msgid "Back to main menu"
 msgstr "Tornar al menú principal"
 
@@ -1604,7 +1891,7 @@ msgstr "Error del dispositiu"
 
 #: src/seedsigner/views/view.py
 msgid "Cannot access camera"
-msgstr "No es pot accedir a la càmera"
+msgstr "No es pot usar la càmera"
 
 #: src/seedsigner/views/view.py
 msgid "Disconnect power and check for a loose camera connection."
