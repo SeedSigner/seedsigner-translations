@@ -1,0 +1,1894 @@
+# Translations template for seedsigner.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the seedsigner project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+# 
+# Translators:
+# StellarStoic, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: seedsigner 0.8.8\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-29 19:46+0000\n"
+"PO-Revision-Date: 2022-04-29 13:50+0000\n"
+"Last-Translator: StellarStoic, 2026\n"
+"Language-Team: Slovenian (https://app.transifex.com/seedsigner/teams/135832/sl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.16.0\n"
+"Language: sl\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+#. Testnet bitcoin
+#: src/seedsigner/gui/components.py
+msgid "tBtc"
+msgstr "tBtc"
+
+#. Testnet sats
+#: src/seedsigner/gui/components.py
+msgid "tSats"
+msgstr "tSats"
+
+#: src/seedsigner/gui/components.py src/seedsigner/gui/screens/psbt_screens.py
+msgid "btc"
+msgstr "btc"
+
+#: src/seedsigner/gui/components.py src/seedsigner/gui/screens/psbt_screens.py
+#: src/seedsigner/models/settings_definition.py
+msgid "sats"
+msgstr "sats"
+
+#: src/seedsigner/gui/toast.py
+msgid ""
+"You can remove\n"
+"the SD card now"
+msgstr ""
+"SD kartico lahko\n"
+"zdaj odstranite"
+
+#: src/seedsigner/gui/toast.py
+msgid "SD card removed"
+msgstr "SD kartica odstranjena"
+
+#: src/seedsigner/gui/toast.py
+msgid "SD card inserted"
+msgstr "SD kartica vstavljena"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Review Transaction"
+msgstr "Pregled transakcije"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Review details"
+msgstr "Pregled podrobnosti"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "1 input"
+msgstr "1 vhod"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "input 1"
+msgstr "vhod 1"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "input 2"
+msgstr "vhod 2"
+
+#. Indicates that items have been omitted from a series: e.g. "1, 2, 3, [...],
+#. 8"
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "[ ... ]"
+msgstr "[ ... ]"
+
+#. Input number will be inserted (e.g. "input 3")
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "input {}"
+msgstr "vhod {}"
+
+#. Ellipsis ("...") characters used to truncate an address (e.g. "bc1qabc...")
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "..."
+msgstr "..."
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+#: src/seedsigner/views/psbt_views.py
+msgid "self-transfer"
+msgstr "lastni prenos"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "recipient 1"
+msgstr "prejemnik 1"
+
+#. Inserts the recipient number (e.g. the fifth one is: "recipient 5")
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "recipient {}"
+msgstr "prejemnik {}"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "fee"
+msgstr "provizija"
+
+#. Technical term, should probably NOT be translated in most languages
+#: src/seedsigner/gui/screens/psbt_screens.py
+#: src/seedsigner/views/psbt_views.py
+msgid "OP_RETURN"
+msgstr "OP_RETURN"
+
+#. Label for a change output in the PSBT Overview flow diagram
+#: src/seedsigner/gui/screens/psbt_screens.py
+#: src/seedsigner/views/psbt_views.py
+msgid "change"
+msgstr "ostanek"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Transaction Math"
+msgstr "Izračun transakcije"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Review recipients"
+msgstr "Pregled prejemnikov"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "input"
+msgid_plural "inputs"
+msgstr[0] "vhod"
+msgstr[1] "vhoda"
+msgstr[2] "vhodi"
+msgstr[3] "vhodov"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "recipient"
+msgid_plural "recipients"
+msgstr[0] "prejemnik"
+msgstr[1] "prejemnika"
+msgstr[2] "prejemniki"
+msgstr[3] "prejemnikov"
+
+#. Sats destroyed by an OP_RETURN output; sits alongside "recipients", "fee",
+#. and "change" in the transaction's arithmetic
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burned"
+msgstr "izguba"
+
+#. Denonination is inserted (e.g. your "btc change" or "sats change")
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "{} change"
+msgstr "{} ostank"
+
+#. Describes the address type (change or receive)
+#: src/seedsigner/gui/screens/psbt_screens.py
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "change address"
+msgstr "naslov za ostanek"
+
+#. Describes the address type (change or receive)
+#: src/seedsigner/gui/screens/psbt_screens.py
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "receive address"
+msgstr "naslov za prejem"
+
+#. Symbol for index number, e.g. "address #3"
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "#"
+msgstr "#"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Address verified!"
+msgstr "Naslov preverjen!"
+
+#. Variable is an address index such as "#20000". Calls out that this address
+#. is far beyond the addresses being spent.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Distant index {}"
+msgstr "Oddaljeni indeks {}"
+
+#. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "raw hex data"
+msgstr "surovi hex podatki"
+
+#. How much of an OP_RETURN payload too large to show all of could not be
+#. displayed (e.g. "3,456 bytes not shown"). Keep it short: it must fit on one
+#. line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "{} bytes not shown"
+msgstr "{} bajtov ni prikazanih"
+
+#. An OP_RETURN output destroys any sats sent to it (e.g. "burns 10,000
+#. sats").
+#. Keep it short: it must fit on one line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burns {} sats"
+msgstr "uniči {} sats"
+
+#. Shown in place of an OP_RETURN payload when the output carries no data
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "(no data)"
+msgstr "(brez podatkov)"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Sign Transaction"
+msgstr "Podpiši transakcijo"
+
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Click to approve this transaction"
+msgstr "Kliknite za odobritev transakcije"
+
+#: src/seedsigner/gui/screens/scan_screens.py
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "back"
+msgstr "nazaj"
+
+#. Inserts the percentage value of the animated QR scan progress
+#: src/seedsigner/gui/screens/scan_screens.py
+msgid "{}%"
+msgstr "{} %"
+
+#. Increase QR code screen brightness
+#: src/seedsigner/gui/screens/screen.py
+msgid "Brighter"
+msgstr "Svetlejše"
+
+#. Decrease QR code screen brightness
+#: src/seedsigner/gui/screens/screen.py
+msgid "Darker"
+msgstr "Temnejše"
+
+#: src/seedsigner/gui/screens/screen.py
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/views/seed_views.py
+msgid "Success!"
+msgstr "Uspešno!"
+
+#: src/seedsigner/gui/screens/screen.py
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/views/seed_views.py
+msgid "OK"
+msgstr "OK"
+
+#: src/seedsigner/gui/screens/screen.py src/seedsigner/views/psbt_views.py
+#: src/seedsigner/views/seed_views.py
+msgid "Caution"
+msgstr "Pozor"
+
+#: src/seedsigner/gui/screens/screen.py src/seedsigner/views/seed_views.py
+msgid "Privacy Leak!"
+msgstr "Uhajanje zasebnosti!"
+
+#: src/seedsigner/gui/screens/screen.py
+msgid "I understand"
+msgstr "Razumem"
+
+#: src/seedsigner/gui/screens/screen.py
+msgid "Classified Info!"
+msgstr "Zaupni podatki!"
+
+#: src/seedsigner/gui/screens/screen.py src/seedsigner/views/scan_views.py
+#: src/seedsigner/views/view.py
+msgid "Error"
+msgstr "Napaka"
+
+#: src/seedsigner/gui/screens/screen.py
+msgid "Restarting"
+msgstr "Znova zaganjam"
+
+#: src/seedsigner/gui/screens/screen.py
+msgid ""
+"SeedSigner is restarting.\n"
+"\n"
+"All in-memory data will be wiped."
+msgstr ""
+"SeedSigner se znova zaganja.\n"
+"\n"
+"Vsi podatki v pomnilniku bodo izbrisani."
+
+#: src/seedsigner/gui/screens/screen.py
+msgid "Just Unplug It"
+msgstr "Preprosto izklopite"
+
+#: src/seedsigner/gui/screens/screen.py
+msgid "It is safe to disconnect power at any time."
+msgstr "Napajanje lahko varno odklopite kadarkoli."
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Finalize Seed"
+msgstr "Dokončaj seed"
+
+#. a label for the shortened Key-id of a BIP-32 master HD wallet
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/gui/screens/tools_screens.py
+#: src/seedsigner/views/seed_views.py
+msgid "fingerprint"
+msgstr "prstni odtis"
+
+#. Displays the page number and total: (e.g. page 1 of 6)
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Seed Words: {}/{}"
+msgstr "Seed besede: {}/{}"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "BIP-85 Index"
+msgstr "Indeks BIP-85"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Verify Backup?"
+msgstr "Preverite varnostno kopijo?"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Optionally verify that your mnemonic backup is correct."
+msgstr "Po želji preverite, ali je varnostna kopija seed fraze pravilna."
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Derivation Path"
+msgstr "Derivacijska pot"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/views/seed_views.py
+msgid "Export xpub"
+msgstr "Izvozi xpub"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Xpub Details"
+msgstr "Podrobnosti xpub"
+
+#. Short for "BIP-32 Master Fingerprint"
+#. a label for the shortened Key-id of a BIP-32 master HD wallet
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Fingerprint"
+msgstr "Prstni odtis"
+
+#. Short for "Derivation Path"
+#. a label for the derivation-path into a BIP-32 HD wallet
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Derivation"
+msgstr "Derivacija"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Xpub"
+msgstr "Xpub"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/models/settings_definition.py
+#: src/seedsigner/views/seed_views.py
+msgid "BIP-39 Passphrase"
+msgstr "Passphrase BIP-39"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Verify Passphrase"
+msgstr "Preveri passphrase"
+
+#. Describes the effect of applying a BIP-39 passphrase; it changes the seed's
+#. fingerprint
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "changes fingerprint"
+msgstr "spremeni prstni odtis"
+
+#. Refers to the SeedQR type: Standard or Compact
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Standard"
+msgstr "Standardni"
+
+#. Briefly explains the Standard SeedQR data format
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "BIP-39 wordlist indices"
+msgstr "Indeksi BIP-39 seznama besed"
+
+#. Refers to the SeedQR type: Standard or Compact
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Compact"
+msgstr "Kompaktni"
+
+#. Briefly explains the Compact SeedQR data format
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Raw entropy bits"
+msgstr "Surovi biti entropije"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Transcribe SeedQR"
+msgstr "Prepiši SeedQR"
+
+#. Refers to the QR code size: 21x21, 25x25, or 29x29
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Begin {}x{}"
+msgstr "Začni {}x{}"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "click to exit"
+msgstr "kliknite za izhod"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid ""
+"Optionally scan your transcribed SeedQR to confirm that it reads back "
+"correctly."
+msgstr ""
+"Po želji skenirajte prepisani SeedQR in preverite, ali se pravilno prebere."
+
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/views/seed_views.py
+msgid "Verify Address"
+msgstr "Preveri naslov"
+
+#. Inserts the nth address number (e.g. "Checking address 7")
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Checking address {}"
+msgstr "Preverjam naslov {}"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Address Verified"
+msgstr "Naslov preverjen"
+
+#. Describes the address index (e.g. "index 7")
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "index {}"
+msgstr "indeks {}"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Multisig Verification"
+msgstr "Preverjanje multisig"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid ""
+"Load your multisig wallet descriptor to verify your receive/self-transfer or"
+" change address."
+msgstr ""
+"Naložite opisnik multisig denarnice za preverjanje naslova za prejem/lastni "
+"prenos ali ostanek."
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Descriptor Loaded"
+msgstr "Opisnik naložen"
+
+#. Label for the multisig wallet's signing policy (e.g. 2-of-3)
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Policy"
+msgstr "Pravilo"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Signing Keys"
+msgstr "Ključi za podpisovanje"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Review Message"
+msgstr "Pregled sporočila"
+
+#. Short for "Next step"
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
+#: src/seedsigner/views/tools_views.py
+msgid "Next"
+msgstr "Naprej"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "Confirm Address"
+msgstr "Potrdi naslov"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+#: src/seedsigner/views/seed_views.py
+msgid "Sign message"
+msgstr "Podpiši sporočilo"
+
+#: src/seedsigner/gui/screens/seed_screens.py
+msgid "derivation path"
+msgstr "derivacijska pot"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py src/seedsigner/views/view.py
+msgid "Settings"
+msgstr "Nastavitve"
+
+#. Short for "Input/Output"; screen to make sure the buttons and camera are
+#. working properly
+#: src/seedsigner/gui/screens/settings_screens.py
+msgid "I/O Test"
+msgstr "Test V/I"
+
+#. Blank the screen
+#: src/seedsigner/gui/screens/settings_screens.py
+msgid "Clear"
+msgstr "Počisti"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+msgid "Exit"
+msgstr "Izhod"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Capturing image..."
+msgstr "Zajemam sliko ..."
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py
+msgid "Donate"
+msgstr "Doniraj"
+
+#. If your language uses the percent sign ("%"), your translation must also
+#. use
+#. two percent signs ("%%") due to python formatting oddities. "100%%" will be
+#. rendered as "100%".
+#: src/seedsigner/gui/screens/settings_screens.py
+#, python-format
+msgid ""
+"SeedSigner is 100%% free & open source, funded solely by the Bitcoin community.\n"
+"\n"
+"Donate onchain or LN at:"
+msgstr ""
+"SeedSigner je 100%% brezplačen in odprtokoden, financira ga izključno bitcoin skupnost.\n"
+"\n"
+"Doniraj z onchain ali LN:"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py
+msgid "Version"
+msgstr "Različica"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py
+msgid "Settings QR"
+msgstr "QR nastavitev"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+msgid "Settings updated..."
+msgstr "Nastavitve posodobljene ..."
+
+#: src/seedsigner/gui/screens/settings_screens.py src/seedsigner/views/view.py
+msgid "Home"
+msgstr "Domov"
+
+#. Counts frames collected so far vs the total required (e.g. 12/50)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "{}/{}"
+msgstr "{}/{}"
+
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "click a button"
+msgstr "kliknite gumb"
+
+#. Shown while the camera gathers the image frames a new seed requires
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Collecting entropy frames"
+msgstr "Zajemam okvire entropije"
+
+#. A prompt to the user to either accept or reshoot the image
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "reshoot"
+msgstr "znova posnemi"
+
+#. A prompt to the user to either accept or reshoot the image
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "accept"
+msgstr "sprejmi"
+
+#. current roll number vs total rolls (e.g. roll 7 of 50)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Dice Roll {}/{}"
+msgstr "Met kocke {}/{}"
+
+#. Build the last word in a 12 or 24 word BIP-39 mnemonic seed phrase.
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Build Final Word"
+msgstr "Sestavi besedo"
+
+#. Final word calc. `mnemonic_length` = 12 or 24. `num_bits` = 7 or 3 (bits of
+#. entropy in final word).
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid ""
+"The {mnemonic_length}th word is built from {num_bits} more entropy bits plus"
+" auto-calculated checksum."
+msgstr ""
+"Beseda {mnemonic_length} je sestavljena iz {num_bits} dodatnih bitov "
+"entropije in kontrolne vsote."
+
+#. current coin-flip number vs total flips (e.g. flip 3 of 4)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Coin Flip {}/{}"
+msgstr "Met kovanca {}/{}"
+
+#. How we call the "front" side result during a coin toss.
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Heads = 1"
+msgstr "Cifra = 1"
+
+#. How we call the "back" side result during a coin toss.
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Tails = 0"
+msgstr "Grb = 0"
+
+#. The additional entropy the user supplied (e.g. coin flips)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Your input: \"{}\""
+msgstr "Vaš vnos: \"{}\""
+
+#. A function of "x" to be used for detecting errors in "x"
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Checksum"
+msgstr "Kontrolna vsota"
+
+#. labeled presentation of the last word in a BIP-39 mnemonic seed phrase.
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Final Word: \"{}\""
+msgstr "Zadnja beseda: \"{}\""
+
+#. a label for the last word of a 12-word BIP-39 mnemonic seed phrase
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "12th Word"
+msgstr "12. beseda"
+
+#. a label for the last word of a 24-word BIP-39 mnemonic seed phrase
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "24th Word"
+msgstr "24. beseda"
+
+#. a label for the tool to explore public addresses for this seed.
+#: src/seedsigner/gui/screens/tools_screens.py
+#: src/seedsigner/views/seed_views.py src/seedsigner/views/tools_views.py
+msgid "Address Explorer"
+msgstr "Raziskovalec naslovov"
+
+#. a label for a BIP-380-ish Output Descriptor
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Wallet descriptor"
+msgstr "Opisnik denarnice"
+
+#. Insert the number of addrs displayed per screen (e.g. "Next 10")
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Next {}"
+msgstr "Naprej {}"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Enabled"
+msgstr "Omogočeno"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Disabled"
+msgstr "Onemogočeno"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Prompt"
+msgstr "Vprašaj"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Required"
+msgstr "Zahtevano"
+
+#. QR code format option; "default" = this is the format most wallets use
+#: src/seedsigner/models/settings_definition.py
+msgid "Animated (default)"
+msgstr "Animirano (privzeto)"
+
+#. QR code format option (static = single frame, not animated)
+#: src/seedsigner/models/settings_definition.py
+msgid "Static"
+msgstr "Statično"
+
+#. QR code format option: old format that Specter Desktop used to use
+#: src/seedsigner/models/settings_definition.py
+msgid "Specter legacy"
+msgstr "Specter (zastarelo)"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "BTC"
+msgstr "BTC"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Threshold at 0.01"
+msgstr "Prag pri 0,01"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "BTC | sats hybrid"
+msgstr "BTC | sats hibrid"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "0°"
+msgstr "0°"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "90°"
+msgstr "90°"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "180°"
+msgstr "180°"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "270°"
+msgstr "270°"
+
+#. QR code density option: Low, Medium, High
+#: src/seedsigner/models/settings_definition.py
+msgid "Low"
+msgstr "Nizka"
+
+#. QR code density option: Low, Medium, High
+#: src/seedsigner/models/settings_definition.py
+msgid "Medium"
+msgstr "Srednja"
+
+#. QR code density option: Low, Medium, High
+#: src/seedsigner/models/settings_definition.py
+msgid "High"
+msgstr "Visoka"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Mainnet"
+msgstr "Mainnet"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Testnet"
+msgstr "Testnet"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Regtest"
+msgstr "Regtest"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Store Settings on SD card"
+msgstr "Shranjuj nastavitve na SD kartico"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Insert SD card to enable"
+msgstr "Za omogočitev vstavite SD kartico"
+
+#: src/seedsigner/models/settings_definition.py
+#: src/seedsigner/views/seed_views.py
+msgid "Single Sig"
+msgstr "En podpis"
+
+#: src/seedsigner/models/settings_definition.py
+#: src/seedsigner/views/seed_views.py
+msgid "Multisig"
+msgstr "Multisig"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Native Segwit"
+msgstr "Native Segwit"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Nested Segwit"
+msgstr "Nested Segwit"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Legacy"
+msgstr "Legacy"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Taproot"
+msgstr "Taproot"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Custom Derivation"
+msgstr "Derivacija po meri"
+
+#. MicroSD notification duration setting - Display notification for 5 seconds
+#: src/seedsigner/models/settings_definition.py
+msgid "5 seconds"
+msgstr "5 sekund"
+
+#. MicroSD notification duration setting - Display notification until the SD
+#. card is removed
+#: src/seedsigner/models/settings_definition.py
+msgid "Until SD removed"
+msgstr "Do odstranitve SD kartice"
+
+#. Terminology used by Electrum seeds; equivalent to BIP-39 passphrase
+#: src/seedsigner/models/settings_definition.py
+msgid "Custom Extension"
+msgstr "Razširitev po meri"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Language"
+msgstr "Jezik"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Mnemonic language"
+msgstr "Jezik seed fraze"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Persistent settings"
+msgstr "Trajne nastavitve"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Denomination display"
+msgstr "Prikaz enote"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Bitcoin network"
+msgstr "Bitcoin omrežje"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "QR code density"
+msgstr "Gostota QR kode"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Sig types"
+msgstr "Vrste podpisov"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Script types"
+msgstr "Vrste skriptov"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Xpub QR format"
+msgstr "Format xpub QR"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Show xpub details"
+msgstr "Prikaži podrobnosti xpub"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "BIP-39 passphrase"
+msgstr "Passphrase BIP-39"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Camera rotation"
+msgstr "Zasuk kamere"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Compact SeedQR"
+msgstr "Kompaktni SeedQR"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "BIP-85 child seeds"
+msgstr "Podrejeni seed-i BIP-85"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Electrum seeds"
+msgstr "Electrum seed-i"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Native Segwit only"
+msgstr "Samo Native Segwit"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "MicroSD notification duration"
+msgstr "Trajanje obvestila MicroSD"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Message signing"
+msgstr "Podpisovanje sporočil"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Show privacy warnings"
+msgstr "Prikaži opozorila o zasebnosti"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Show dire warnings"
+msgstr "Prikaži resna opozorila"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Show QR brightness tips"
+msgstr "Prikaži nasvete o svetlosti QR"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "Show partner logos"
+msgstr "Prikaži logotipe partnerjev"
+
+#. Hardware settings option to specify the screen driver (e.g. st7789 vs
+#. ili9341)
+#: src/seedsigner/models/settings_definition.py
+msgid "Display type"
+msgstr "Vrsta zaslona"
+
+#. Hardware settings option to invert how the screen driver displays colors.
+#: src/seedsigner/models/settings_definition.py
+msgid "Invert colors"
+msgstr "Obrni barve"
+
+#: src/seedsigner/models/settings_definition.py
+msgid "QR background color"
+msgstr "Barva ozadja QR"
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
+#: src/seedsigner/views/tools_views.py
+msgid "Scan a seed"
+msgstr "Skeniraj seed"
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
+#: src/seedsigner/views/tools_views.py
+msgid "Enter 12-word seed"
+msgstr "Vnesi 12-besedni seed"
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
+#: src/seedsigner/views/tools_views.py
+msgid "Enter 24-word seed"
+msgstr "Vnesi 24-besedni seed"
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
+#: src/seedsigner/views/tools_views.py
+msgid "Enter Electrum seed"
+msgstr "Vnesi Electrum seed"
+
+#. Inserts fingerprint w/"?" to indicate that this seed can't sign the current
+#. PSBT
+#: src/seedsigner/views/psbt_views.py
+msgid "{} (?)"
+msgstr "{} (?)"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Select Signer"
+msgstr "Izberi podpisnika"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Parsing PSBT..."
+msgstr "Razčlenjujem PSBT ..."
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
+msgid "Continue"
+msgstr "Nadaljuj"
+
+#. Total sats destroyed by this transaction's OP_RETURN outputs (e.g. "10,000
+#. sats")
+#: src/seedsigner/views/psbt_views.py
+msgid "{} sats"
+msgstr "{} sats"
+
+#. "Burns" means the sats are destroyed: sent to OP_RETURN outputs, which can
+#. never be spent. "OP_RETURN" is a technical term, should probably NOT be
+#. translated in most languages
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction burns these sats in OP_RETURN outputs. They can never be "
+"spent."
+msgstr ""
+"Ta transakcija uniči te sate v izhodih OP_RETURN. Nikoli jih ne bo mogoče "
+"porabiti."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "High Fee!"
+msgstr "Visoka provizija!"
+
+#. Variable is the percentage of the total output value (excluding change)
+#. that
+#. the fee exceeds. (e.g. "This transaction has a fee higher than 25% of the
+#. total output value (excluding change).") If your language uses the percent
+#. sign ("%"), your translation must also use two percent signs ("%%") due to
+#. python formatting oddities. "{}%%" will be rendered as "25%".
+#: src/seedsigner/views/psbt_views.py
+#, python-format
+msgid ""
+"This transaction has a fee higher than {}%% of the total output value "
+"(excluding change)."
+msgstr ""
+"Ta transakcija ima provizijo, ki presega {}%% od skupne vrednosti izhodov "
+"(brez ostanka)."
+
+#. User will receive no change back; the inputs to this transaction are fully
+#. spent
+#: src/seedsigner/views/psbt_views.py
+msgid "Full Spend!"
+msgstr "Poraba vsega!"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction spends its entire input value. No change is coming back to "
+"your wallet."
+msgstr ""
+"Ta transakcija porabi celotno vrednost vhodov. V denarnico se ostanek ne "
+"vrača."
+
+#. Warns that funds are coming back to the user's own wallet (as change or a
+#. self-transfer) at an address far beyond the ones this transaction spends
+#. from, which their wallet may not look far enough ahead to find.
+#: src/seedsigner/views/psbt_views.py
+msgid "Distant Address"
+msgstr "Oddaljeni naslov"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Funds return to an address far beyond the ones being spent. Your wallet may "
+"not find them."
+msgstr ""
+"Sredstva se vračajo daleč onkraj porabljenih naslovov. Denarnica jih morda "
+"ne bo našla."
+
+#. Future-tense used to indicate that this transaction will send this amount,
+#. as opposed to "Send" on its own which could be misread as an instant
+#. command
+#. (e.g. "Send Now").
+#: src/seedsigner/views/psbt_views.py
+msgid "Will Send"
+msgstr "Bo poslano"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Next recipient"
+msgstr "Naslednji prejemnik"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Skip verification"
+msgstr "Preskoči preverjanje"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Verify multisig change"
+msgstr "Preveri multisig drobiž"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Verify multisig addr"
+msgstr "Preveri multisig naslov"
+
+#. The amount you're receiving back from the transaction
+#: src/seedsigner/views/psbt_views.py
+msgid "Your Change"
+msgstr "Vaš ostanek"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Self-Transfer"
+msgstr "Lastni prenos"
+
+#. The amount you're receiving back from the transaction, not yet verified as
+#. going to your wallet
+#: src/seedsigner/views/psbt_views.py
+msgid "Unverified Change"
+msgstr "Nepreverjen ostanek"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Unverified Self-Transfer"
+msgstr "Nepreverjen lastni prenos"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Proceed anyway"
+msgstr "Vseeno nadaljuj"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This address can't be verified as yours unless you scan your descriptor."
+msgstr ""
+"Tega naslova ni mogoče potrditi kot vašega, razen če skenirate svoj opisnik."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Select a different seed"
+msgstr "Izberi drug seed"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Seed Can't Sign"
+msgstr "Seed ne more podpisati"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "None of the inputs in this transaction are controlled by this seed."
+msgstr "Nobenega od vhodov v tej transakciji ne nadzoruje ta seed."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Discard transaction"
+msgstr "Zavrzi transakcijo"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Suspicious Transaction"
+msgstr "Sumljiva transakcija"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Likely an Attack!"
+msgstr "Verjetno napad!"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The transaction's change/self-transfer output is not going back to your "
+"wallet."
+msgstr ""
+"Izhod transakcije za ostanek/lastni prenos se ne vrača v vašo denarnico."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Transaction Problem"
+msgstr "Težava s transakcijo"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction incorrectly claims that one of its inputs belongs to this "
+"seed."
+msgstr ""
+"Ta transakcija napačno trdi, da eden od njenih vhodov pripada temu seedu."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction claims too many keys for one of its outputs."
+msgstr "Ta transakcija za enega od svojih izhodov navaja preveč ključev."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction claims taproot and non-taproot keys for the same script."
+msgstr "Ta transakcija za isti skript navaja taproot in ne-taproot ključe."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's OP_RETURN data is malformed."
+msgstr "Podatki OP_RETURN v tej transakciji so nepravilni."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction uses a key of yours that this device will not sign with."
+msgstr ""
+"Ta transakcija uporablja vaš ključ, s katerim ta naprava ne bo podpisovala."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents where one of its outputs pays."
+msgstr "Ta transakcija lažno prikazuje, kam plačuje eden od njenih izhodov."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents which keys own an input."
+msgstr "Ta transakcija lažno prikazuje, kateri ključi imajo vhod."
+
+#. The transaction's outputs spend more than its inputs hold, which is
+#. impossible.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's outputs send more than its inputs provide."
+msgstr "Izhodi te transakcije pošiljajo več, kot zagotavljajo njeni vhodi."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction left out a script that one of its inputs needs."
+msgstr ""
+"Ta transakcija je izpustila skript, ki ga eden od njenih vhodov potrebuje."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied the wrong script for one of its inputs."
+msgstr "Ta transakcija je za enega od svojih vhodov priložila napačen skript."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied an extra script for one of its inputs."
+msgstr "Ta transakcija je za enega od svojih vhodov priložila odvečen skript."
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
+msgid "Not Yet Implemented"
+msgstr "Še ni izvedeno"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction needs a taproot script path signature."
+msgstr "Ta transakcija potrebuje podpis taproot skript poti."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Unsafe Derivation Path"
+msgstr "Nevarna derivacijska pot"
+
+#. Variable is a derivation path such as "m/84'/0'/0'/5/0", shown on its own
+#. line, where this transaction sends funds back to the user's seed. "Our"
+#. refers to SeedSigner.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"{}\n"
+"failed our safety checks."
+msgstr ""
+"{}\n"
+"ni prestala naših varnostnih preverjanj."
+
+#. This transaction includes inputs from multiple wallets (accounts)
+#. controlled
+#. by this seed. This can be allowed for some script types, but not this one.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Inputs from multiple wallets: cannot complete verification for this script "
+"type."
+msgstr ""
+"Vhodi iz več denarnic: preverjanja za to vrsto skripta ni mogoče dokončati."
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction has an output whose keys are not properly sorted. BIP-67 "
+"compliance is required."
+msgstr ""
+"Ta transakcija ima izhod, katerega ključi niso pravilno razvrščeni. "
+"Zahtevana je skladnost z BIP-67."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Wrong Descriptor"
+msgstr "Napačen opisnik"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Descriptor Mismatch"
+msgstr "Neujemanje opisnika"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This descriptor is not for the wallet this transaction spends from."
+msgstr "Ta opisnik ni za denarnico, iz katere ta transakcija troši."
+
+#. Variable is either "change" or "self-transfer".
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The descriptor matches the transaction's inputs, but not its {} address."
+msgstr "Opisnik se ujema z vhodi transakcije, ne pa z njenim naslovom za {}."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Address Verification Failed"
+msgstr "Preverjanje ni uspelo"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction's input amounts cannot be verified, so its fee cannot be "
+"trusted."
+msgstr ""
+"Zneskov vhodov te transakcije ni mogoče preveriti, zato proviziji ni mogoče "
+"zaupati."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction is missing required data for one of its inputs."
+msgstr "Tej transakciji manjkajo obvezni podatki za enega od vhodov."
+
+#. Title for one of several OP_RETURN outputs (e.g. "OP_RETURN (#2)").
+#. "OP_RETURN" is a technical term, should probably NOT be translated in most
+#. languages
+#: src/seedsigner/views/psbt_views.py
+msgid "OP_RETURN (#{})"
+msgstr "OP_RETURN (#{})"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Approve transaction"
+msgstr "Odobri transakcijo"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Select different seed"
+msgstr "Izberi drug seed"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Transaction Error"
+msgstr "Napaka transakcije"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Signing Failed"
+msgstr "Podpisovanje ni uspelo"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Signing with this seed did not add a valid signature."
+msgstr "Podpis s tem seedom ni dodal veljavnega podpisa."
+
+#: src/seedsigner/views/scan_views.py
+msgid "Scan a QR code"
+msgstr "Skenirajte QR kodo"
+
+#: src/seedsigner/views/scan_views.py
+msgid "QRCode not recognized or not yet supported."
+msgstr "QR koda ni prepoznana ali še ni podprta."
+
+#: src/seedsigner/views/scan_views.py
+msgid "Wrong QR Type"
+msgstr "Napačna vrsta QR"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Scan Transaction"
+msgstr "Skeniraj transakcijo"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Expected a transaction"
+msgstr "Pričakovana je bila transakcija"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Scan SeedQR"
+msgstr "Skeniraj SeedQR"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Expected a SeedQR"
+msgstr "Pričakovan je bil SeedQR"
+
+#: src/seedsigner/views/scan_views.py src/seedsigner/views/seed_views.py
+msgid "Scan descriptor"
+msgstr "Skeniraj opisnik"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Expected a wallet descriptor QR"
+msgstr "Pričakovana je QR koda opisnika denarnice"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Scan address QR"
+msgstr "Skeniraj QR naslova"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Expected an address QR"
+msgstr "Pričakovana je bila QR koda naslova"
+
+#: src/seedsigner/views/scan_views.py
+msgid "Unknown QR Type"
+msgstr "Neznana vrsta QR"
+
+#: src/seedsigner/views/scan_views.py
+msgid "QRCode is invalid or is a data format not yet supported."
+msgstr "QR koda je neveljavna ali pa je njen format podatkov še nepodprt."
+
+#: src/seedsigner/views/scan_views.py src/seedsigner/views/view.py
+msgid "Back to Main Menu"
+msgstr "Nazaj v glavni meni"
+
+#. This is on the opening splash screen, displayed above the HRF logo
+#: src/seedsigner/views/screensaver.py
+msgid "With support from:"
+msgstr "S podporo:"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Load a seed"
+msgstr "Naloži seed"
+
+#: src/seedsigner/views/seed_views.py
+msgid "In-Memory Seeds"
+msgstr "Seed-i v pomnilniku"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Load the seed to verify"
+msgstr "Naložite seed za preverjanje"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Select seed to verify"
+msgstr "Izberite seed za preverjanje"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Sign Message"
+msgstr "Podpiši sporočilo"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Load the seed to sign with"
+msgstr "Naložite seed za podpisovanje"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Select seed to sign with"
+msgstr "Izberite seed za podpisovanje"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Scan a SeedQR"
+msgstr "Skenirajte SeedQR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Create a seed"
+msgstr "Ustvari seed"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Load a Seed"
+msgstr "Naloži seed"
+
+#. Inserts the word number (e.g. "Seed Word #6")
+#: src/seedsigner/views/seed_views.py
+msgid "Seed Word #{}"
+msgstr "Seed beseda #{}"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Review & edit"
+msgstr "Preglej in uredi"
+
+#: src/seedsigner/views/seed_views.py src/seedsigner/views/tools_views.py
+msgid "Discard"
+msgstr "Zavrzi"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Invalid Mnemonic!"
+msgstr "Neveljavna seed fraza!"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Checksum failure; not a valid seed phrase."
+msgstr "Napaka kontrolne vsote; to ni veljavna seed fraza."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Done"
+msgstr "Končano"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Edit passphrase"
+msgstr "Uredi passphrase"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Discard passphrase"
+msgstr "Zavrzi passphrase"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Skip passphrase"
+msgstr "Preskoči passphrase"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Discard passphrase?"
+msgstr "Zavrzi passphrase?"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Your current passphrase entry will be erased."
+msgstr "Vaš trenutni vnos passphrase bo izbrisan."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Skip passphrase?"
+msgstr "Preskoči passphrase?"
+
+#: src/seedsigner/views/seed_views.py
+msgid "You have not entered a passphrase yet."
+msgstr "Passphrase še niste vnesli."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Keep seed"
+msgstr "Obdrži seed"
+
+#. Inserts the seed fingerprint
+#: src/seedsigner/views/seed_views.py
+msgid "Wipe seed {} from the device?"
+msgstr "Izbrišem seed {} iz naprave?"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Discard Seed?"
+msgstr "Zavrzi seed?"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Electrum Warning"
+msgstr "Opozorilo Electrum"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Some features are disabled for Electrum seeds."
+msgstr "Nekatere funkcije so pri Electrum seedih onemogočene."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Scan transaction"
+msgstr "Skeniraj transakcijo"
+
+#: src/seedsigner/views/seed_views.py src/seedsigner/views/tools_views.py
+msgid "Address explorer"
+msgstr "Raziskovalec naslovov"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Backup seed"
+msgstr "Varnostna kopija seeda"
+
+#: src/seedsigner/views/seed_views.py
+msgid "BIP-85 child seed"
+msgstr "Podrejeni seed BIP-85"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Discard seed"
+msgstr "Zavrzi seed"
+
+#: src/seedsigner/views/seed_views.py
+msgid "View seed words"
+msgstr "Prikaži seed besede"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Export as SeedQR"
+msgstr "Izvozi kot SeedQR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Backup Seed"
+msgstr "Varnostna kopija seeda"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Export Xpub"
+msgstr "Izvozi xpub"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Xpub QR Format"
+msgstr "Format xpub QR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Xpub can be used to view all future transactions."
+msgstr "Xpub omogoča vpogled v vse prihodnje transakcije."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Generating xpub..."
+msgstr "Ustvarjam xpub ..."
+
+#: src/seedsigner/views/seed_views.py
+msgid "You must keep your seed words private & away from all online devices."
+msgstr ""
+"Seed besede shranite na varnem, ločeno od vseh naprav, povezanih s spletom."
+
+#. Inserts the child index (e.g. "Child #0")
+#: src/seedsigner/views/seed_views.py
+msgid "Child #{}"
+msgstr "Podrejeni #{}"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Seed Words"
+msgstr "Seed besede"
+
+#: src/seedsigner/views/seed_views.py
+msgid "12 Words"
+msgstr "12 besed"
+
+#: src/seedsigner/views/seed_views.py
+msgid "24 Words"
+msgstr "24 besed"
+
+#: src/seedsigner/views/seed_views.py
+msgid "BIP-85 Num Words"
+msgstr "Št. besed BIP-85"
+
+#: src/seedsigner/views/seed_views.py
+msgid "BIP-85 Index Error"
+msgstr "Napaka indeksa BIP-85"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Invalid Child Index"
+msgstr "Neveljaven indeks"
+
+#: src/seedsigner/views/seed_views.py
+msgid "BIP-85 Child Index must be between 0 and 2^31-1."
+msgstr "Indeks podrejenega BIP-85 mora biti med 0 in 2^31-1."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Try again"
+msgstr "Poskusi znova"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Verify"
+msgstr "Preveri"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Skip"
+msgstr "Preskoči"
+
+#. Inserts the word number (e.g. "Verify Word #1")
+#: src/seedsigner/views/seed_views.py
+msgid "Verify Word #{}"
+msgstr "Preveri besedo #{}"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Review seed words"
+msgstr "Preglej seed besede"
+
+#. Inserts the word number and the word (e.g. "Word #1 is not "apple"!")
+#: src/seedsigner/views/seed_views.py
+msgid "Word #{} is not \"{}\"!"
+msgstr "Beseda #{} ni \"{}\"!"
+
+#. User selected the wrong word during the mnemonic backup test (e.g.
+#. incorrectly said the 5th word was "zoo")
+#: src/seedsigner/views/seed_views.py
+msgid "Wrong Word!"
+msgstr "Napačna beseda!"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Verification Error"
+msgstr "Napaka preverjanja"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Backup Verified"
+msgstr "Kopija preverjena"
+
+#: src/seedsigner/views/seed_views.py
+msgid "All mnemonic backup words were successfully verified!"
+msgstr "Vse besede varnostne kopije so bile uspešno preverjene!"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Standard: 25x25"
+msgstr "Standardni: 25x25"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Compact: 21x21"
+msgstr "Kompaktni: 21x21"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Standard: 29x29"
+msgstr "Standardni: 29x29"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Compact: 25x25"
+msgstr "Kompaktni: 25x25"
+
+#: src/seedsigner/views/seed_views.py
+msgid "SeedQR Format"
+msgstr "Format SeedQR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "SeedQR is your private key!"
+msgstr "SeedQR je vaš zasebni ključ!"
+
+#: src/seedsigner/views/seed_views.py
+msgid ""
+"Never photograph or scan it into a device that connects to the internet."
+msgstr ""
+"Nikoli ga ne fotografirajte ali skenirajte v napravo, povezano s spletom."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Confirm SeedQR"
+msgstr "Potrdi SeedQR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Confirm SeedQR?"
+msgstr "Potrdi SeedQR?"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Scan your SeedQR"
+msgstr "Skenirajte svoj SeedQR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Error!"
+msgstr "Napaka!"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Your transcribed SeedQR does not match your original seed!"
+msgstr "Vaš prepisani SeedQR se ne ujema z izvirnim seedom!"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Review SeedQR"
+msgstr "Pregled SeedQR"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Your transcribed SeedQR could not be read!"
+msgstr "Vašega prepisanega SeedQR ni bilo mogoče prebrati!"
+
+#: src/seedsigner/views/seed_views.py
+msgid ""
+"Your transcribed SeedQR successfully scanned and yielded the same seed."
+msgstr "Vaš prepisani SeedQR se je uspešno prebral in dal isti seed."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Sig type can't be auto-detected from this address. Please specify:"
+msgstr ""
+"Vrste podpisa iz tega naslova ni mogoče samodejno zaznati. Določite jo:"
+
+#. Option when scanning for a matching address; skips ten addresses ahead
+#: src/seedsigner/views/seed_views.py
+msgid "Skip 10"
+msgstr "Preskoči 10"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Unsupported Descriptor"
+msgstr "Nepodprt opisnik"
+
+#: src/seedsigner/views/seed_views.py
+msgid "This device can't verify addresses with this descriptor."
+msgstr "Ta naprava ne more preverjati naslovov s tem opisnikom."
+
+#: src/seedsigner/views/seed_views.py
+msgid "Return to transaction"
+msgstr "Nazaj na transakcijo"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Verify addr"
+msgstr "Preveri naslov"
+
+#. Multisig policy. For a "2 of 3" policy, "threshold" = 2; "n" = 3
+#: src/seedsigner/views/seed_views.py
+msgid "{threshold} of {n}"
+msgstr "{threshold} od {n}"
+
+#: src/seedsigner/views/seed_views.py
+msgid "Signing messages for custom derivation paths not supported"
+msgstr "Podpisovanje sporočil za derivacijske poti po meri ni podprto"
+
+#: src/seedsigner/views/settings_views.py
+msgid "Advanced"
+msgstr "Napredno"
+
+#: src/seedsigner/views/settings_views.py
+msgid "Hardware"
+msgstr "Strojna oprema"
+
+#: src/seedsigner/views/settings_views.py
+msgid "I/O test"
+msgstr "I/O test"
+
+#: src/seedsigner/views/settings_views.py
+msgid "Dev Options"
+msgstr "Razvijalske možnosti"
+
+#. Title of a warning dialog when configuring a setting that requires at least
+#. one option to be selected.
+#: src/seedsigner/views/settings_views.py
+msgid "Selection Required"
+msgstr "Potrebna izbira"
+
+#. The name of the setting being configured (e.g. "Script types") will be
+#. inserted.
+#: src/seedsigner/views/settings_views.py
+msgid "At least one option must be selected for \"{}\"."
+msgstr "Za \"{}\" je treba izbrati vsaj eno možnost."
+
+#. Text for the button that returns the user to the setting configuration
+#. screen.
+#: src/seedsigner/views/settings_views.py
+msgid "Return to setting"
+msgstr "Nazaj na nastavitev"
+
+#: src/seedsigner/views/settings_views.py
+msgid "Persistent Settings enabled. Settings saved to SD card."
+msgstr "Trajne nastavitve omogočene. Nastavitve se shranjujejo na kartico SD."
+
+#: src/seedsigner/views/settings_views.py
+msgid "Settings updated in temporary memory"
+msgstr "Nastavitve posodobljene v začasnem pomnilniku"
+
+#: src/seedsigner/views/tools_views.py
+msgid "New seed"
+msgstr "Nov seed"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Calc 12th/24th word"
+msgstr "Izračunaj 12./24. besedo"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Verify address"
+msgstr "Preveri naslov"
+
+#: src/seedsigner/views/tools_views.py src/seedsigner/views/view.py
+msgid "Tools"
+msgstr "Orodja"
+
+#. Shown when the camera fails to collect enough frames for a new seed.
+#. "expected" and "actual" are the number of frames.
+#: src/seedsigner/views/tools_views.py
+msgid ""
+"Entropy collection failed. Expected {expected} preview frames, got {actual}"
+msgstr ""
+"Zbiranje entropije ni uspelo. Pričakovanih {expected} , dobljenih {actual} "
+"predoglednih okvirov"
+
+#: src/seedsigner/views/tools_views.py
+msgid "12 words"
+msgstr "12 besed"
+
+#: src/seedsigner/views/tools_views.py
+msgid "24 words"
+msgstr "24 besed"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Mnemonic Length"
+msgstr "Dolžina seed fraze"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Calculating..."
+msgstr "Izračunavam ..."
+
+#. Inserts the number of dice rolls needed for a 12-word mnemonic
+#: src/seedsigner/views/tools_views.py
+msgid "12 words ({} rolls)"
+msgstr "12 besed ({} metov)"
+
+#. Inserts the number of dice rolls needed for a 24-word mnemonic
+#: src/seedsigner/views/tools_views.py
+msgid "24 words ({} rolls)"
+msgstr "24 besed ({} metov)"
+
+#. Label to gather entropy through coin tosses
+#: src/seedsigner/views/tools_views.py
+msgid "Coin flip entropy"
+msgstr "Entropija kovanca"
+
+#. Label to gather entropy through user specified BIP-39 word
+#: src/seedsigner/views/tools_views.py
+msgid "Word selection entropy"
+msgstr "Entropija izbire besed"
+
+#. Label to allow user to default entropy as all-zeros
+#: src/seedsigner/views/tools_views.py
+msgid "Finalize with zeros"
+msgstr "Dokončaj z ničlami"
+
+#. label to calculate the last word of a BIP-39 mnemonic seed phrase
+#: src/seedsigner/views/tools_views.py
+msgid "Final Word Calc"
+msgstr "Izračun zadnje besede"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Load seed"
+msgstr "Naloži seed"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Scan wallet descriptor"
+msgstr "Skeniraj opisnik denarnice"
+
+#. label for addresses where others send us incoming payments
+#: src/seedsigner/views/tools_views.py
+msgid "Receive addresses"
+msgstr "Naslovi za prejem"
+
+#. label for addresses that collect the change from our own outgoing payments
+#: src/seedsigner/views/tools_views.py
+msgid "Change addresses"
+msgstr "Naslovi za ostanek"
+
+#. Multisig policy. For a "2 / 3 multisig" policy, "threshold" = 2; "n" = 3
+#: src/seedsigner/views/tools_views.py
+msgid "{threshold} / {n} multisig"
+msgstr "{threshold} / {n} multisig"
+
+#. a status message that our payment addresses are being calculated
+#: src/seedsigner/views/tools_views.py
+msgid "Calculating addrs..."
+msgstr "Izračunavam naslove ..."
+
+#: src/seedsigner/views/tools_views.py
+msgid "Custom Derivation address explorer not yet implemented"
+msgstr "Raziskovalec naslovov za derivacijo po meri še ni na voljo"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Single sig descriptors not yet supported"
+msgstr "Opisniki z enim podpisom še niso podprti"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Receive Addrs"
+msgstr "Naslovi za prejem"
+
+#: src/seedsigner/views/tools_views.py
+msgid "Change Addrs"
+msgstr "Naslovi za ostanek"
+
+#: src/seedsigner/views/view.py
+msgid "Scan"
+msgstr "Skeniraj"
+
+#: src/seedsigner/views/view.py
+msgid "Seeds"
+msgstr "Seedi"
+
+#: src/seedsigner/views/view.py
+msgid "Restart"
+msgstr "Znova zaženi"
+
+#: src/seedsigner/views/view.py
+msgid "Power off"
+msgstr "Izklopi"
+
+#: src/seedsigner/views/view.py
+msgid "Reset / Power"
+msgstr "Ponastavi / Napajanje"
+
+#: src/seedsigner/views/view.py
+msgid "This is still on our to-do list!"
+msgstr "To je še na našem seznamu opravil!"
+
+#: src/seedsigner/views/view.py
+msgid "Work In Progress"
+msgstr "V izdelavi"
+
+#: src/seedsigner/views/view.py
+msgid "Back to main menu"
+msgstr "Nazaj v glavni meni"
+
+#. The network setting (mainnet/testnet/regtest) doesn't match the provided
+#. derivation path
+#: src/seedsigner/views/view.py
+msgid "Network Mismatch"
+msgstr "Neujemanje omrežja"
+
+#. Button option to alter a setting
+#: src/seedsigner/views/view.py
+msgid "Change Setting"
+msgstr "Spremeni nastavitev"
+
+#. "network" will be mainnet/testnet/regtest.
+#: src/seedsigner/views/view.py
+msgid "Current network setting ({network}) doesn't match {derivation_path}."
+msgstr ""
+"Trenutna nastavitev omrežja ({network}) se ne ujema z {derivation_path}."
+
+#: src/seedsigner/views/view.py
+msgid "System Error"
+msgstr "Sistemska napaka"
+
+#: src/seedsigner/views/view.py
+msgid "Hardware Error"
+msgstr "Napaka strojne opreme"
+
+#: src/seedsigner/views/view.py
+msgid "Cannot access camera"
+msgstr "Do kamere ni mogoče dostopati"
+
+#: src/seedsigner/views/view.py
+msgid "Disconnect power and check for a loose camera connection."
+msgstr "Odklopite napajanje in preverite, ali je priključek kamere zrahljan."
+
+#: src/seedsigner/views/view.py
+msgid "Update setting"
+msgstr "Posodobi nastavitev"
+
+#. Inserts the name of a settings option (e.g. "Persistent Settings" is
+#. currently...)
+#: src/seedsigner/views/view.py
+msgid "\"{}\" is currently disabled in Settings."
+msgstr "\"{}\" je trenutno onemogočen v nastavitvah."
+
+#: src/seedsigner/views/view.py
+msgid "Option Disabled"
+msgstr "Možnost onemogočena"
+
+#: src/seedsigner/views/view.py
+msgid "Action Required"
+msgstr "Potreben ukrep"
+
+#: src/seedsigner/views/view.py
+msgid ""
+"You must remove the\n"
+"MicroSD card to continue."
+msgstr ""
+"Za nadaljevanje morate\n"
+"odstraniti kartico MicroSD."
