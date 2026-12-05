@@ -172,7 +172,7 @@ msgstr "#"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Address verified!"
-msgstr "Η διεύθυνση επαληθεύθηκε!"
+msgstr "Έγκυρη διεύθυνση!"
 
 #. Variable is an address index such as "#20000". Calls out that this address
 #. is far beyond the addresses being spent.
@@ -572,8 +572,8 @@ msgid ""
 "The {mnemonic_length}th word is built from {num_bits} more entropy bits plus"
 " auto-calculated checksum."
 msgstr ""
-"Η {mnemonic_length}η λέξη δημιουργείται από {num_bits} επιπλέον bits "
-"εντροπίας plus αυτόματο checksum."
+"Η {mnemonic_length}η λέξη σχηματίζεται από {num_bits} επιπλέον entropy bits "
+"και αυτόματο checksum."
 
 #. current coin-flip number vs total flips (e.g. flip 3 of 4)
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -745,7 +745,7 @@ msgstr "Nested Segwit"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Legacy"
-msgstr "Nested Segwit -παλαιού τύπου"
+msgstr "Legacy"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Taproot"
@@ -1011,7 +1011,7 @@ msgstr "Ανεπιβεβαίωτα ρέστα"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Unverified Self-Transfer"
-msgstr "Ανεπιβεβαίωτη αυτομεταφορά"
+msgstr "Ανεπαλήθευτη self-transfer"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Proceed anyway"
@@ -1606,7 +1606,7 @@ msgstr "Άκυρο"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Unsupported Descriptor"
-msgstr "Μη υποστηριζόμενο descriptor"
+msgstr "Μη υποστηριζόμενο"
 
 #: src/seedsigner/views/seed_views.py
 msgid "This device can't verify addresses with this descriptor."
