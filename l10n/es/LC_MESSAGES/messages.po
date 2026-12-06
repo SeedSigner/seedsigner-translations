@@ -16,9 +16,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: seedsigner 0.8.7\n"
+"Project-Id-Version: seedsigner 0.8.8\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-03-05 22:02+0000\n"
+"POT-Creation-Date: 2026-11-29 19:46+0000\n"
 "PO-Revision-Date: 2022-04-29 13:50+0000\n"
 "Last-Translator: Keith Mukai, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/seedsigner/teams/135832/es/)\n"
@@ -152,6 +152,12 @@ msgstr[0] "destinatario"
 msgstr[1] "destinatarios"
 msgstr[2] "destinatarios"
 
+#. Sats destroyed by an OP_RETURN output; sits alongside "recipients", "fee",
+#. and "change" in the transaction's arithmetic
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burned"
+msgstr "quemados"
+
 #. Denonination is inserted (e.g. your "btc change" or "sats change")
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "{} change"
@@ -178,10 +184,35 @@ msgstr "#"
 msgid "Address verified!"
 msgstr "¡Dirección verificada!"
 
+#. Variable is an address index such as "#20000". Calls out that this address
+#. is far beyond the addresses being spent.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "Distant index {}"
+msgstr "Índice distante {}"
+
 #. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "raw hex data"
 msgstr "datos hexadecimales"
+
+#. How much of an OP_RETURN payload too large to show all of could not be
+#. displayed (e.g. "3,456 bytes not shown"). Keep it short: it must fit on one
+#. line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "{} bytes not shown"
+msgstr "{} bytes no mostrados"
+
+#. An OP_RETURN output destroys any sats sent to it (e.g. "burns 10,000
+#. sats").
+#. Keep it short: it must fit on one line.
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "burns {} sats"
+msgstr "quema {} sats"
+
+#. Shown in place of an OP_RETURN payload when the output carries no data
+#: src/seedsigner/gui/screens/psbt_screens.py
+msgid "(no data)"
+msgstr "(sin datos)"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Sign Transaction"
@@ -223,7 +254,8 @@ msgstr "¡Éxito!"
 msgid "OK"
 msgstr "OK"
 
-#: src/seedsigner/gui/screens/screen.py
+#: src/seedsigner/gui/screens/screen.py src/seedsigner/views/psbt_views.py
+#: src/seedsigner/views/seed_views.py
 msgid "Caution"
 msgstr "Precaución"
 
@@ -275,7 +307,7 @@ msgstr "Finalizar frase semilla"
 #: src/seedsigner/gui/screens/tools_screens.py
 #: src/seedsigner/views/seed_views.py
 msgid "fingerprint"
-msgstr "Huella"
+msgstr "huella"
 
 #. Displays the page number and total: (e.g. page 1 of 6)
 #: src/seedsigner/gui/screens/seed_screens.py
@@ -312,7 +344,7 @@ msgstr "Detalles de Xpub"
 #: src/seedsigner/gui/screens/seed_screens.py
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Fingerprint"
-msgstr "Huella "
+msgstr "Huella"
 
 #. Short for "Derivation Path"
 #. a label for the derivation-path into a BIP-32 HD wallet
@@ -495,6 +527,11 @@ msgstr ""
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py
+msgid "Version"
+msgstr "Versión"
+
+#: src/seedsigner/gui/screens/settings_screens.py
+#: src/seedsigner/views/settings_views.py
 msgid "Settings QR"
 msgstr "Configurar QR"
 
@@ -506,9 +543,19 @@ msgstr "Ajustes actualizados"
 msgid "Home"
 msgstr "Menú"
 
+#. Counts frames collected so far vs the total required (e.g. 12/50)
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "{}/{}"
+msgstr "{}/{}"
+
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "click a button"
 msgstr "Clic para foto"
+
+#. Shown while the camera gathers the image frames a new seed requires
+#: src/seedsigner/gui/screens/tools_screens.py
+msgid "Collecting entropy frames"
+msgstr "Recolectando fotogramas de entropía"
 
 #. A prompt to the user to either accept or reshoot the image
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -872,20 +919,45 @@ msgstr "Elegir firmante"
 msgid "Parsing PSBT..."
 msgstr "Analizando PSBT..."
 
-#: src/seedsigner/views/psbt_views.py
-msgid "Unsupported Script Type!"
-msgstr "¡No soportado!"
-
-#: src/seedsigner/views/psbt_views.py
-msgid ""
-"Transaction has unsupported input script type, please verify your change "
-"addresses."
-msgstr ""
-"Tipo de script de entrada incompatible. Verifique direcciones de cambio."
-
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
 msgid "Continue"
 msgstr "Continuar"
+
+#. Total sats destroyed by this transaction's OP_RETURN outputs (e.g. "10,000
+#. sats")
+#: src/seedsigner/views/psbt_views.py
+msgid "{} sats"
+msgstr "{} sats"
+
+#. "Burns" means the sats are destroyed: sent to OP_RETURN outputs, which can
+#. never be spent. "OP_RETURN" is a technical term, should probably NOT be
+#. translated in most languages
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction burns these sats in OP_RETURN outputs. They can never be "
+"spent."
+msgstr ""
+"Esta transacción quema estos sats en salidas OP_RETURN. Nunca podrán "
+"gastarse."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "High Fee!"
+msgstr "¡Tasa alta!"
+
+#. Variable is the percentage of the total output value (excluding change)
+#. that
+#. the fee exceeds. (e.g. "This transaction has a fee higher than 25% of the
+#. total output value (excluding change).") If your language uses the percent
+#. sign ("%"), your translation must also use two percent signs ("%%") due to
+#. python formatting oddities. "{}%%" will be rendered as "25%".
+#: src/seedsigner/views/psbt_views.py
+#, python-format
+msgid ""
+"This transaction has a fee higher than {}%% of the total output value "
+"(excluding change)."
+msgstr ""
+"Esta transacción tiene una tasa mayor al {}%% del valor total de las salidas"
+" (sin incluir el cambio)."
 
 #. User will receive no change back; the inputs to this transaction are fully
 #. spent
@@ -900,6 +972,21 @@ msgid ""
 msgstr ""
 "Esta transacción gasta todo el saldo. No hay cambio de vuelta a tu "
 "billetera."
+
+#. Warns that funds are coming back to the user's own wallet (as change or a
+#. self-transfer) at an address far beyond the ones this transaction spends
+#. from, which their wallet may not look far enough ahead to find.
+#: src/seedsigner/views/psbt_views.py
+msgid "Distant Address"
+msgstr "Dirección distante"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Funds return to an address far beyond the ones being spent. Your wallet may "
+"not find them."
+msgstr ""
+"Los fondos regresan a una dirección muy alejada. Es posible que tu billetera"
+" no los encuentre."
 
 #. Future-tense used to indicate that this transaction will send this amount,
 #. as opposed to "Send" on its own which could be misread as an instant
@@ -921,6 +1008,10 @@ msgstr "Saltar verificación"
 msgid "Verify multisig change"
 msgstr "Verificar cambio de Multifirma"
 
+#: src/seedsigner/views/psbt_views.py
+msgid "Verify multisig addr"
+msgstr "Verificar dirección de Multifirma"
+
 #. The amount you're receiving back from the transaction
 #: src/seedsigner/views/psbt_views.py
 msgid "Your Change"
@@ -930,39 +1021,219 @@ msgstr "Tu cambio"
 msgid "Self-Transfer"
 msgstr "Autotransferencia"
 
+#. The amount you're receiving back from the transaction, not yet verified as
+#. going to your wallet
 #: src/seedsigner/views/psbt_views.py
-msgid "Verify multisig addr"
-msgstr "Verificar dirección de Multifirma"
+msgid "Unverified Change"
+msgstr "Cambio no verificado"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Verifying Change..."
-msgstr "Verificando cambio..."
+msgid "Unverified Self-Transfer"
+msgstr "Autotransferencia no verificada"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Verifying Self-Transfer..."
-msgstr "Verificando autotransferencia..."
+msgid "Proceed anyway"
+msgstr "Continuar de todos modos"
 
-#. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
-msgid "Transaction's {} address could not be verified from wallet descriptor."
-msgstr "No se pudo verificar la dirección de {} desde el descriptor."
+msgid ""
+"This address can't be verified as yours unless you scan your descriptor."
+msgstr ""
+"No se puede verificar que esta dirección sea tuya a menos que escanees tu "
+"descriptor."
 
-#. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
-msgid "Transaction's {} address could not be generated from your seed."
-msgstr "No se pudo generar la dirección de {} desde tu semilla."
+msgid "Select a different seed"
+msgstr "Elegir Otra Semilla"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Seed Can't Sign"
+msgstr "La semilla no puede firmar"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "None of the inputs in this transaction are controlled by this seed."
+msgstr ""
+"Ninguna de las entradas de esta transacción está controlada por esta "
+"semilla."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Discard transaction"
+msgstr "Descartar transacción"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Suspicious Transaction"
 msgstr "Transacción sospechosa"
 
 #: src/seedsigner/views/psbt_views.py
+msgid "Likely an Attack!"
+msgstr "¡Posible ataque!"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The transaction's change/self-transfer output is not going back to your "
+"wallet."
+msgstr ""
+"La salida de cambio/autotransferencia de esta transacción no regresa a tu "
+"billetera."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Transaction Problem"
+msgstr "Problema con la transacción"
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction incorrectly claims that one of its inputs belongs to this "
+"seed."
+msgstr ""
+"Esta transacción afirma incorrectamente que una de sus entradas pertenece a "
+"esta semilla."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction claims too many keys for one of its outputs."
+msgstr "Esta transacción declara demasiadas claves para una de sus salidas."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction claims taproot and non-taproot keys for the same script."
+msgstr ""
+"Esta transacción declara claves taproot y no taproot para el mismo script."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's OP_RETURN data is malformed."
+msgstr "Los datos OP_RETURN de esta transacción están mal formados."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction uses a key of yours that this device will not sign with."
+msgstr ""
+"Esta transacción usa una de tus claves con la que este dispositivo no "
+"firmará."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents where one of its outputs pays."
+msgstr "Esta transacción falsea el destino de pago de una de sus salidas."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction misrepresents which keys own an input."
+msgstr "Esta transacción falsea qué claves son dueñas de una entrada."
+
+#. The transaction's outputs spend more than its inputs hold, which is
+#. impossible.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction's outputs send more than its inputs provide."
+msgstr ""
+"Las salidas de esta transacción envían más de lo que aportan sus entradas."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction left out a script that one of its inputs needs."
+msgstr "Esta transacción omitió un script que necesita una de sus entradas."
+
+#. The transaction/psbt contains a deception that we consider an attack.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied the wrong script for one of its inputs."
+msgstr ""
+"Esta transacción proporcionó un script incorrecto para una de sus entradas."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction supplied an extra script for one of its inputs."
+msgstr ""
+"Esta transacción proporcionó un script adicional para una de sus entradas."
+
+#: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
+msgid "Not Yet Implemented"
+msgstr "Aún no se ha implementado"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction needs a taproot script path signature."
+msgstr "Esta transacción requiere una firma por ruta de script taproot."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Unsafe Derivation Path"
+msgstr "Ruta de derivación insegura"
+
+#. Variable is a derivation path such as "m/84'/0'/0'/5/0", shown on its own
+#. line, where this transaction sends funds back to the user's seed. "Our"
+#. refers to SeedSigner.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"{}\n"
+"failed our safety checks."
+msgstr ""
+"{}\n"
+"no pasó nuestras verificaciones de seguridad."
+
+#. This transaction includes inputs from multiple wallets (accounts)
+#. controlled
+#. by this seed. This can be allowed for some script types, but not this one.
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"Inputs from multiple wallets: cannot complete verification for this script "
+"type."
+msgstr ""
+"Entradas de varias billeteras: no se puede completar la verificación para "
+"este tipo de script."
+
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"This transaction has an output whose keys are not properly sorted. BIP-67 "
+"compliance is required."
+msgstr ""
+"Esta transacción tiene una salida cuyas claves no están ordenadas "
+"correctamente. Se requiere cumplir con BIP-67."
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Wrong Descriptor"
+msgstr "Descriptor incorrecto"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "Descriptor Mismatch"
+msgstr "Descriptor no coincide"
+
+#: src/seedsigner/views/psbt_views.py
+msgid "This descriptor is not for the wallet this transaction spends from."
+msgstr ""
+"Este descriptor no corresponde a la billetera de la que gasta esta "
+"transacción."
+
+#. Variable is either "change" or "self-transfer".
+#: src/seedsigner/views/psbt_views.py
+msgid ""
+"The descriptor matches the transaction's inputs, but not its {} address."
+msgstr ""
+"El descriptor coincide con las entradas, pero no con la dirección de {}."
+
+#: src/seedsigner/views/psbt_views.py
 msgid "Address Verification Failed"
 msgstr "Fallo verificación"
 
 #: src/seedsigner/views/psbt_views.py
-msgid "Discard transaction"
-msgstr "Descartar transacción"
+msgid ""
+"This transaction's input amounts cannot be verified, so its fee cannot be "
+"trusted."
+msgstr ""
+"No se pueden verificar los montos de las entradas de esta transacción, así "
+"que su tasa no es confiable."
+
+#. The transaction/psbt has an error but does not seem to be malicious.
+#: src/seedsigner/views/psbt_views.py
+msgid "This transaction is missing required data for one of its inputs."
+msgstr ""
+"A esta transacción le faltan datos requeridos para una de sus entradas."
+
+#. Title for one of several OP_RETURN outputs (e.g. "OP_RETURN (#2)").
+#. "OP_RETURN" is a technical term, should probably NOT be translated in most
+#. languages
+#: src/seedsigner/views/psbt_views.py
+msgid "OP_RETURN (#{})"
+msgstr "OP_RETURN (#{})"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Approve transaction"
@@ -1375,6 +1646,14 @@ msgid "Cancel"
 msgstr "Cancelar"
 
 #: src/seedsigner/views/seed_views.py
+msgid "Unsupported Descriptor"
+msgstr "Descriptor no compatible"
+
+#: src/seedsigner/views/seed_views.py
+msgid "This device can't verify addresses with this descriptor."
+msgstr "Este dispositivo no puede verificar direcciones con este descriptor."
+
+#: src/seedsigner/views/seed_views.py
 msgid "Return to transaction"
 msgstr "Volver a la transacción"
 
@@ -1449,6 +1728,15 @@ msgstr "Verificar dirección"
 #: src/seedsigner/views/tools_views.py src/seedsigner/views/view.py
 msgid "Tools"
 msgstr "Herramientas"
+
+#. Shown when the camera fails to collect enough frames for a new seed.
+#. "expected" and "actual" are the number of frames.
+#: src/seedsigner/views/tools_views.py
+msgid ""
+"Entropy collection failed. Expected {expected} preview frames, got {actual}"
+msgstr ""
+"Falló la recolección de entropía. Se esperaban {expected} fotogramas de "
+"vista previa, se obtuvieron {actual}"
 
 #: src/seedsigner/views/tools_views.py
 msgid "12 words"
@@ -1567,10 +1855,6 @@ msgstr "¡Todavía en la lista de cosas por hacer!"
 #: src/seedsigner/views/view.py
 msgid "Work In Progress"
 msgstr "Trabajo en proceso"
-
-#: src/seedsigner/views/view.py
-msgid "Not Yet Implemented"
-msgstr "Aún no se ha implementado"
 
 #: src/seedsigner/views/view.py
 msgid "Back to main menu"
